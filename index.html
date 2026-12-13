@@ -1,0 +1,1678 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>هذه رسالته لك | رسائل من نور أمير المؤمنين علي بن أبي طالب (عليه السلام)</title>
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Google Fonts: Amiri, Aref Ruqaa, Tajawal -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Aref+Ruqaa:wght@400;700&family=Tajawal:wght@300;400;500;700;800&display=swap" rel="stylesheet">
+
+  <!-- QRCode.js Library -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+
+  <!-- إعدادات الألوان والخطوط والظلال في Tailwind -->
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            ivory: {
+              light: '#FDFBF7',
+              DEFAULT: '#FBF8F1',
+              dark: '#F3ECDD',
+            },
+            beige: {
+              light: '#EFE6D5',
+              DEFAULT: '#E5D7BE',
+              dark: '#D4C19C',
+            },
+            gold: {
+              light: '#DFC16D',
+              DEFAULT: '#C59B27',
+              bright: '#D4AF37',
+              dark: '#9E7814',
+              deep: '#7A5B0B',
+            },
+            emerald: {
+              royal: '#143D33',
+              medium: '#1B5244',
+              light: '#246B59',
+            }
+          },
+          fontFamily: {
+            ruqaa: ['"Aref Ruqaa"', 'serif'],
+            amiri: ['"Amiri"', 'serif'],
+            tajawal: ['"Tajawal"', 'sans-serif'],
+          },
+          boxShadow: {
+            'gold-soft': '0 10px 30px -5px rgba(197, 155, 39, 0.18)',
+            'gold-glow': '0 0 25px rgba(197, 155, 39, 0.35)',
+            'card-luxury': '0 25px 50px -12px rgba(20, 61, 51, 0.28)',
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    /* الأنماط الأساسية والزخارف الإسلامية */
+    body {
+      background-color: #FBF8F1;
+      color: #143D33;
+      font-family: 'Tajawal', sans-serif;
+      overflow-x: hidden;
+    }
+
+    /* خلفية زخرفة هندسية إسلامية شفافة وخفيفة لا تعيق القراءة */
+    .islamic-bg-pattern {
+      background-color: #FBF8F1;
+      background-image: url("data:image/svg+xml,%3Csvg width='80' height='80' viewBox='0 0 80 80' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' stroke='%23C59B27' stroke-width='0.75' stroke-opacity='0.14'%3E%3Cpath d='M40 0 L49.5 30.5 L80 40 L49.5 49.5 L40 80 L30.5 49.5 L0 40 L30.5 30.5 Z'/%3E%3Ccircle cx='40' cy='40' r='14'/%3E%3Cpath d='M40 12 L68 40 L40 68 L12 40 Z'/%3E%3C/g%3E%3C/svg%3E");
+    }
+
+    /* تدرجات ذهبية وزمردية */
+    .gold-gradient-text {
+      background: linear-gradient(135deg, #9E7814 0%, #D4AF37 45%, #8F6B0E 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .gold-gradient-bg {
+      background: linear-gradient(135deg, #C59B27 0%, #D4AF37 50%, #B0841A 100%);
+    }
+
+    .emerald-gradient-bg {
+      background: linear-gradient(145deg, #143D33 0%, #1B5244 100%);
+    }
+
+    /* تصميم بطاقات الأرقام */
+    .num-tile {
+      transition: all 0.25s cubic-bezier(0.22, 1, 0.36, 1);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .num-tile::before {
+      content: '';
+      position: absolute;
+      inset: 3px;
+      border: 1px solid rgba(197, 155, 39, 0.28);
+      border-radius: 0.65rem;
+      pointer-events: none;
+      transition: all 0.25s ease;
+    }
+
+    .num-tile:hover {
+      transform: translateY(-4px) scale(1.03);
+      box-shadow: 0 12px 24px -6px rgba(197, 155, 39, 0.32);
+      border-color: #C59B27;
+    }
+
+    .num-tile:hover::before {
+      border-color: rgba(197, 155, 39, 0.75);
+    }
+
+    .num-tile:active {
+      transform: scale(0.95);
+    }
+
+    .num-tile.visited {
+      background: linear-gradient(135deg, #F3ECDD 0%, #E5D7BE 100%);
+      border-color: rgba(197, 155, 39, 0.6);
+    }
+
+    /* حركة فتح الرسالة التدريجية */
+    @keyframes envelopeOpen {
+      0% {
+        opacity: 0;
+        transform: scale(0.86) translateY(28px);
+      }
+      60% {
+        opacity: 1;
+        transform: scale(1.01) translateY(-3px);
+      }
+      100% {
+        opacity: 1;
+        transform: scale(1) translateY(0);
+      }
+    }
+
+    .animate-card-reveal {
+      animation: envelopeOpen 0.55s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+    }
+
+    @keyframes textFadeIn {
+      0% { opacity: 0; transform: translateY(10px); }
+      100% { opacity: 1; transform: translateY(0); }
+    }
+
+    .animate-quote-text {
+      animation: textFadeIn 0.6s ease-out 0.12s both;
+    }
+
+    /* شريط التمرير */
+    ::-webkit-scrollbar {
+      width: 8px;
+      height: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #F3ECDD;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #C59B27;
+      border-radius: 9999px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #9E7814;
+    }
+  </style>
+</head>
+<body class="islamic-bg-pattern min-h-screen flex flex-col selection:bg-gold/30 selection:text-emerald-royal">
+
+  <!-- شريط زخرفي علوي -->
+  <div class="h-2 w-full gold-gradient-bg shadow-sm"></div>
+
+  <!-- ========================================================= -->
+  <!-- الترويسة الرئيسية (Header)                                -->
+  <!-- ========================================================= -->
+  <header class="relative pt-7 pb-6 px-4 sm:px-6 lg:px-8 max-w-6xl mx-auto w-full text-center">
+
+    <!-- إطار دائري عاجي بحدود ذهبية لشعار اللجنة -->
+    <div class="mb-4 flex justify-center">
+      <div class="w-24 h-24 sm:w-28 sm:h-28 md:w-32 md:h-32 rounded-full bg-ivory-light border-2 border-gold/75 shadow-gold-soft p-2.5 sm:p-3 flex items-center justify-center overflow-hidden relative">
+        <img id="committeeLogoImg"
+             data-logo-target="true"
+             src="https://up6.cc/2026/12/179720114067451.jpg"
+             alt="شعار اللجنة"
+             class="max-w-full max-h-full w-auto h-auto object-contain select-none" />
+      </div>
+    </div>
+
+    <!-- شارة التهنئة بالمولد المبارك -->
+    <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-emerald-royal text-ivory border border-gold/60 shadow-md mb-4">
+      <span class="text-gold-light text-sm">✦</span>
+      <span class="text-xs sm:text-sm font-medium tracking-wide">اللجنة الكاظمية بالملاحة تبارك لكم ذكرى ولادة وليد الكعبة، أمير المؤمنين الإمام علي بن أبي طالب (عليه السلام)</span>
+      <span class="text-gold-light text-sm">✦</span>
+    </div>
+
+    <!-- العنوان الرئيسي -->
+    <h1 class="font-ruqaa text-4xl sm:text-6xl lg:text-7xl font-bold gold-gradient-text py-2 leading-tight drop-shadow-sm">
+      هذه رسالته لك
+    </h1>
+
+    <!-- فاصل زخرفي -->
+    <div class="flex items-center justify-center gap-3 my-3">
+      <div class="h-[1px] w-16 sm:w-28 bg-gradient-to-l from-gold to-transparent"></div>
+      <span class="text-gold text-lg">❖</span>
+      <div class="h-[1px] w-16 sm:w-28 bg-gradient-to-r from-gold to-transparent"></div>
+    </div>
+
+    <!-- العبارة التعريفية -->
+    <p class="font-amiri text-xl sm:text-2xl text-emerald-royal/90 max-w-2xl mx-auto leading-relaxed px-2">
+      «اختر رقمًا، ودع الحظ يختار لك رسالة من نور كلمات أمير المؤمنين علي بن أبي طالب عليه السلام»
+    </p>
+
+    <!-- شريط التقدم والإحصائيات -->
+    <div class="mt-6 max-w-xl mx-auto bg-white/85 backdrop-blur-sm border border-gold/40 rounded-2xl p-3.5 sm:p-4 shadow-sm">
+      <div class="flex flex-wrap items-center justify-between gap-2 text-xs sm:text-sm mb-2">
+        <div class="flex items-center gap-2">
+          <span class="w-2.5 h-2.5 rounded-full bg-emerald-medium animate-ping"></span>
+          <span class="text-emerald-royal/85 font-medium">الرسائل المكتشفة في دورتك:</span>
+          <span id="seenCounter" class="font-bold text-gold-dark text-base">٠</span>
+          <span class="text-emerald-royal/60">من أصل</span>
+          <span id="totalActiveCounter" class="font-bold text-emerald-royal">١٠٠</span>
+        </div>
+
+        <button onclick="confirmResetHistory()" id="resetHistoryBtn" class="hidden items-center gap-1 bg-ivory-dark hover:bg-red-50 text-emerald-royal/80 hover:text-red-700 border border-beige-dark px-3 py-1 rounded-xl transition active:scale-95 cursor-pointer text-xs">
+          <span>↺</span>
+          <span>تصفير سجلي</span>
+        </button>
+      </div>
+      <!-- شريط التقدم المرئي -->
+      <div class="w-full h-2.5 bg-ivory-dark rounded-full overflow-hidden border border-gold/25">
+        <div id="progressBarFill" class="h-full gold-gradient-bg transition-all duration-500 rounded-full" style="width: 0%"></div>
+      </div>
+    </div>
+  </header>
+
+  <!-- ========================================================= -->
+  <!-- المحتوى الرئيسي: شبكة الأرقام من 1 إلى 100                 -->
+  <!-- ========================================================= -->
+  <main class="flex-grow max-w-5xl mx-auto w-full px-4 sm:px-6 lg:px-8 pb-16">
+    <div class="bg-white/80 backdrop-blur-md border border-gold/45 rounded-3xl p-4 sm:p-8 shadow-gold-soft">
+      <div class="text-center mb-6">
+        <p class="text-sm sm:text-base text-emerald-royal/85 font-medium">
+          توكّل على الله واختر أي رقم من الشبكة أدناه لتُفتح لك رسالتك الخاصة
+        </p>
+      </div>
+
+      <!-- شبكة الأرقام الـ 100 -->
+      <div id="numbersGrid" class="grid grid-cols-5 sm:grid-cols-8 md:grid-cols-10 gap-2.5 sm:gap-3.5">
+        <!-- يتم توليد البطاقات الرقمية 1 إلى 100 تلقائياً عند التحميل -->
+      </div>
+
+      <!-- مفتاح الألوان السفلي -->
+      <div class="mt-6 pt-4 border-t border-gold/25 flex flex-col sm:flex-row items-center justify-between gap-2 text-xs text-emerald-royal/75">
+        <div class="flex items-center gap-2">
+          <span class="inline-block w-3 h-3 rounded bg-ivory-light border border-gold/50"></span>
+          <span>رقم متاح</span>
+          <span class="inline-block w-3 h-3 rounded bg-beige-light border border-gold mr-2"></span>
+          <span>تم الاختيار منه سابقاً (يمكنك إعادة اختياره لرسالة جديدة)</span>
+        </div>
+        <div>
+          <span>جميع الأقوال موثقة من نهج البلاغة ومصادر الحديث المعتمدة</span>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- ========================================================= -->
+  <!-- التذييل (Footer)                                          -->
+  <!-- ========================================================= -->
+  <footer class="emerald-gradient-bg text-ivory/90 border-t-2 border-gold py-6 px-4 mt-auto">
+    <div class="max-w-5xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4 text-center sm:text-right">
+      <div class="flex flex-col sm:flex-row items-center gap-3.5">
+        <!-- شعار اللجنة في التذييل -->
+        <div class="w-14 h-14 sm:w-16 sm:h-16 rounded-full bg-ivory-light border border-gold/75 p-1.5 flex items-center justify-center shrink-0 shadow-sm overflow-hidden">
+          <img data-logo-target="true"
+               src="https://up6.cc/2026/12/179720114067451.jpg"
+               alt="شعار اللجنة"
+               class="max-w-full max-h-full w-auto h-auto object-contain select-none" />
+        </div>
+        <div>
+          <p class="font-ruqaa text-2xl text-gold-light">هذه رسالته لك</p>
+          <p class="text-xs text-ivory/80 mt-1">
+            مبادرة رقمية لنشر نور حكم أمير المؤمنين الإمام علي بن أبي طالب (عليه السلام) في ذكرى مولده الشريف
+          </p>
+        </div>
+      </div>
+
+      <!-- أزرار التذييل: QR Code وإدارة المحتوى -->
+      <div class="flex flex-wrap items-center justify-center gap-3">
+        <button onclick="openQrModal()" class="flex items-center gap-1.5 bg-white/10 hover:bg-white/20 text-gold-light border border-gold/50 px-3.5 py-2 rounded-xl text-xs sm:text-sm transition active:scale-95 cursor-pointer">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4v1m6 11h2m-6 0h-2v4m0-11v3m0 0h.01M12 12h4.01M16 20h4M4 12h4m12 0h.01M5 8h2a1 1 0 001-1V5a1 1 0 00-1-1H5a1 1 0 00-1 1v2a1 1 0 001 1zm12 0h2a1 1 0 001-1V5a1 1 0 00-1-1h-2a1 1 0 00-1 1v2a1 1 0 001 1zM5 20h2a1 1 0 001-1v-2a1 1 0 00-1-1H5a1 1 0 00-1 1v2a1 1 0 001 1z"/>
+          </svg>
+          <span>رمز QR للطباعة</span>
+        </button>
+
+        <button onclick="openAdminAuth()" class="text-xs sm:text-sm text-ivory/75 hover:text-gold-light transition underline underline-offset-4 cursor-pointer px-2 py-1">
+          إدارة المحتوى
+        </button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ========================================================= -->
+  <!-- 1. نافذة عرض الرسالة (Message Reveal Modal)                -->
+  <!-- ========================================================= -->
+  <div id="messageModal" class="fixed inset-0 z-50 hidden items-center justify-center p-3 sm:p-6 bg-emerald-royal/80 backdrop-blur-sm overflow-y-auto">
+    <div class="relative w-full max-w-2xl my-auto animate-card-reveal">
+
+      <!-- البطاقة الإسلامية الفاخرة -->
+      <div class="relative bg-ivory-light border-2 border-gold rounded-3xl shadow-card-luxury overflow-hidden">
+        <!-- إطار داخلي زخرفي -->
+        <div class="m-2.5 sm:m-4 border border-gold/55 rounded-2xl p-5 sm:p-8 relative bg-gradient-to-b from-ivory-light via-ivory to-ivory-dark">
+
+          <!-- زخارف الزوايا -->
+          <div class="absolute top-2 right-2 text-gold/65 text-lg select-none">╔</div>
+          <div class="absolute top-2 left-2 text-gold/65 text-lg select-none">╗</div>
+          <div class="absolute bottom-2 right-2 text-gold/65 text-lg select-none">╚</div>
+          <div class="absolute bottom-2 left-2 text-gold/65 text-lg select-none">╝</div>
+
+          <!-- زر إغلاق علوي -->
+          <button onclick="closeMessageModal()" aria-label="إغلاق" class="absolute top-4 left-4 w-9 h-9 rounded-full bg-beige-light/80 hover:bg-gold hover:text-white text-emerald-royal flex items-center justify-center transition cursor-pointer">
+            ✕
+          </button>
+
+          <!-- ترويسة البطاقة -->
+          <div class="text-center mb-5">
+            <div class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-emerald-royal text-gold-light text-xs sm:text-sm font-medium mb-2 shadow-sm">
+              <span>❖</span>
+              <span>رسالتك من أمير المؤمنين</span>
+              <span id="chosenNumberBadge" class="bg-gold/25 text-ivory px-2 py-0.5 rounded-full text-xs mr-1">الرقم ١</span>
+            </div>
+            <p class="text-xs text-emerald-royal/75 font-medium">قال أمير المؤمنين الإمام علي بن أبي طالب (عليه السلام):</p>
+          </div>
+
+          <!-- نص القول بخط Amiri كبير وواضح -->
+          <div id="quoteContainer" class="my-6 px-2 sm:px-6 text-center animate-quote-text">
+            <blockquote id="quoteText" class="font-amiri text-2xl sm:text-3xl md:text-[32px] font-bold text-emerald-royal leading-[1.85] sm:leading-[1.95]">
+              <!-- نص القول -->
+            </blockquote>
+          </div>
+
+          <!-- فاصل زخرفي -->
+          <div class="flex items-center justify-center gap-2 my-4">
+            <div class="h-[1px] w-14 bg-gold/50"></div>
+            <span class="text-gold text-sm">✦</span>
+            <div class="h-[1px] w-14 bg-gold/50"></div>
+          </div>
+
+          <!-- مصدر القول والتصنيف -->
+          <div class="text-center mb-7">
+            <div class="inline-block bg-white/95 border border-gold/45 rounded-xl px-4 py-2 shadow-sm">
+              <span class="text-xs text-gold-dark font-bold block sm:inline">المصدر: </span>
+              <span id="quoteSource" class="text-sm sm:text-base font-amiri font-bold text-emerald-royal">
+                <!-- المصدر الدقيق -->
+              </span>
+              <span id="quoteCategoryBadge" class="mr-2 inline-block text-[11px] bg-emerald-royal/10 text-emerald-royal font-semibold px-2.5 py-0.5 rounded-md">
+                الحكمة
+              </span>
+            </div>
+          </div>
+
+          <!-- أزرار التفاعل الأربعة -->
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+            <!-- 1. رسالة أخرى -->
+            <button onclick="pickAnotherMessage()" class="flex items-center justify-center gap-2 py-3 px-4 rounded-xl gold-gradient-bg text-emerald-royal font-bold shadow-md hover:brightness-105 transition active:scale-95 cursor-pointer">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15"/>
+              </svg>
+              <span>رسالة أخرى</span>
+            </button>
+
+            <!-- 2. مشاركة عبر واتساب -->
+            <button onclick="shareViaWhatsApp()" class="flex items-center justify-center gap-2 py-3 px-4 rounded-xl bg-[#1E7E48] hover:bg-[#18683B] text-white font-bold shadow-md transition active:scale-95 cursor-pointer">
+              <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24">
+                <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/>
+              </svg>
+              <span>مشاركة عبر واتساب</span>
+            </button>
+
+            <!-- 3. حفظ كصورة -->
+            <button onclick="downloadQuoteImage()" class="flex items-center justify-center gap-2 py-3 px-4 rounded-xl emerald-gradient-bg hover:opacity-95 text-ivory font-bold shadow-md transition active:scale-95 cursor-pointer">
+              <svg class="w-5 h-5 text-gold-light" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z"/>
+              </svg>
+              <span>حفظ كصورة</span>
+            </button>
+
+            <!-- 4. العودة إلى الأرقام -->
+            <button onclick="closeMessageModal()" class="flex items-center justify-center gap-2 py-3 px-4 rounded-xl bg-beige-light hover:bg-beige text-emerald-royal font-bold border border-gold/40 transition active:scale-95 cursor-pointer">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2H6a2 2 0 01-2-2V6zM14 6a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2h-2a2 2 0 01-2-2V6zM4 16a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2H6a2 2 0 01-2-2v-2zM14 16a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2h-2a2 2 0 01-2-2v-2z"/>
+              </svg>
+              <span>العودة إلى الأرقام</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ========================================================= -->
+  <!-- 2. نافذة إتمام جميع الرسائل (Completion Modal)            -->
+  <!-- ========================================================= -->
+  <div id="completionModal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-emerald-royal/80 backdrop-blur-sm">
+    <div class="bg-ivory-light border-2 border-gold rounded-3xl max-w-md w-full p-6 sm:p-8 text-center shadow-card-luxury animate-card-reveal">
+      <div class="w-16 h-16 mx-auto mb-4 rounded-full gold-gradient-bg flex items-center justify-center text-emerald-royal text-3xl shadow-md">
+        ✦
+      </div>
+      <h3 class="font-ruqaa text-3xl text-emerald-royal mb-3">هنيئاً لك هذا النور!</h3>
+      <p class="text-emerald-royal/85 leading-relaxed mb-6">
+        لقد أتممت استلام جميع الرسائل المتاحة (١٠٠ رسالة) في هذه الدورة المباركة من كلمات أمير المؤمنين (عليه السلام). يمكنك الآن بدء دورة جديدة واستلام الرسائل من جديد.
+      </p>
+      <button onclick="resetAndContinue()" class="w-full py-3.5 px-6 rounded-xl emerald-gradient-bg text-gold-light font-bold text-lg shadow-md hover:opacity-95 transition cursor-pointer">
+        بدء دورة جديدة الآن
+      </button>
+    </div>
+  </div>
+
+  <!-- ========================================================= -->
+  <!-- 3. نافذة رمز الاستجابة السريع (QR Code Modal)             -->
+  <!-- ========================================================= -->
+  <div id="qrModal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-emerald-royal/80 backdrop-blur-sm">
+    <div class="bg-ivory-light border-2 border-gold rounded-3xl max-w-md w-full p-6 sm:p-8 text-center shadow-card-luxury animate-card-reveal relative">
+      <button onclick="closeQrModal()" class="absolute top-4 left-4 w-9 h-9 rounded-full bg-beige-light hover:bg-gold hover:text-white text-emerald-royal flex items-center justify-center transition cursor-pointer">
+        ✕
+      </button>
+      <h3 class="font-ruqaa text-3xl text-emerald-royal mb-2">رمز المشاركة السريع</h3>
+      <p class="text-sm text-emerald-royal/75 mb-5">امسح الرمز بكاميرا الجوال للدخول إلى «هذه رسالته لك» أو حمّل البطاقة للطباعة في الإعلانات</p>
+
+      <div class="bg-white p-4 rounded-2xl border-2 border-gold/50 inline-block shadow-inner mb-4">
+        <div id="qrcodeContainer" class="flex items-center justify-center"></div>
+      </div>
+
+      <p id="currentUrlDisplay" class="text-xs text-emerald-royal/65 break-all mb-5 px-2" dir="ltr"></p>
+
+      <div class="flex flex-col sm:flex-row gap-3">
+        <button onclick="downloadQrPoster()" class="flex-1 py-3 px-4 rounded-xl gold-gradient-bg text-emerald-royal font-bold shadow hover:brightness-105 transition cursor-pointer">
+          تحميل بطاقة QR للطباعة
+        </button>
+        <button onclick="copySiteLink()" class="py-3 px-4 rounded-xl bg-emerald-royal text-ivory font-medium hover:bg-emerald-medium transition cursor-pointer">
+          نسخ الرابط
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ========================================================= -->
+  <!-- 4. نافذة تسجيل دخول الإدارة (Admin Auth Modal)            -->
+  <!-- ========================================================= -->
+  <div id="adminAuthModal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-emerald-royal/80 backdrop-blur-sm">
+    <div class="bg-ivory-light border-2 border-gold rounded-3xl max-w-sm w-full p-6 sm:p-8 shadow-card-luxury animate-card-reveal relative">
+      <button onclick="closeAdminAuth()" class="absolute top-4 left-4 w-8 h-8 rounded-full bg-beige-light hover:bg-gold hover:text-white text-emerald-royal flex items-center justify-center transition cursor-pointer">
+        ✕
+      </button>
+      <div class="text-center mb-5">
+        <div class="w-12 h-12 mx-auto mb-3 rounded-2xl emerald-gradient-bg text-gold-light flex items-center justify-center text-xl">
+          🔒
+        </div>
+        <h3 class="font-bold text-xl text-emerald-royal">لوحة إدارة المحتوى</h3>
+        <p class="text-xs text-emerald-royal/70 mt-1">أدخل كلمة المرور للوصول إلى إدارة الأقوال والمصادر</p>
+      </div>
+      <form onsubmit="handleAdminLogin(event)" class="space-y-4">
+        <div>
+          <input type="password" id="adminPasswordInput" placeholder="" class="w-full px-4 py-3 rounded-xl bg-white border border-gold/50 focus:outline-none focus:border-gold text-center text-emerald-royal" required />
+          <p id="adminAuthError" class="text-red-600 text-xs mt-1.5 hidden text-center">كلمة المرور غير صحيحة</p>
+        </div>
+        <button type="submit" class="w-full py-3 rounded-xl emerald-gradient-bg text-gold-light font-bold hover:opacity-95 transition cursor-pointer">
+          دخول اللوحة
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <!-- ========================================================= -->
+  <!-- 5. لوحة التحكم الكاملة (Admin Dashboard Modal)            -->
+  <!-- ========================================================= -->
+  <div id="adminDashboardModal" class="fixed inset-0 z-50 hidden bg-emerald-royal/90 backdrop-blur-md overflow-y-auto">
+    <div class="min-h-screen max-w-6xl mx-auto p-3 sm:p-6 flex flex-col">
+      <div class="bg-ivory-light border-2 border-gold rounded-3xl shadow-2xl flex-grow flex flex-col overflow-hidden">
+
+        <!-- شريط علوي للوحة -->
+        <div class="emerald-gradient-bg text-ivory px-6 py-4 flex flex-wrap items-center justify-between gap-4 border-b border-gold">
+          <div>
+            <h2 class="text-xl sm:text-2xl font-bold text-gold-light flex items-center gap-2">
+              <span>⚙️</span>
+              <span>إدارة قاعدة بيانات الأقوال — هذه رسالته لك</span>
+            </h2>
+            <p class="text-xs text-ivory/75 mt-0.5">إضافة، تعديل، تفعيل/تعطيل، معاينة، وتصدير/استيراد الأقوال الموثقة</p>
+          </div>
+          <div class="flex flex-wrap items-center gap-2">
+            <button onclick="exportDatabaseJson()" class="px-3 py-1.5 rounded-lg bg-white/10 hover:bg-white/20 text-xs text-ivory border border-gold/40 cursor-pointer">
+              تصدير JSON
+            </button>
+            <label class="px-3 py-1.5 rounded-lg bg-white/10 hover:bg-white/20 text-xs text-ivory border border-gold/40 cursor-pointer">
+              استيراد JSON
+              <input type="file" accept=".json" onchange="importDatabaseJson(event)" class="hidden" />
+            </label>
+            <button onclick="resetDefaultDatabase()" class="px-3 py-1.5 rounded-lg bg-red-900/60 hover:bg-red-800 text-xs text-red-100 border border-red-400/30 cursor-pointer">
+              استعادة الافتراضي (١٠٠ قول)
+            </button>
+            <button onclick="closeAdminDashboard()" class="px-4 py-1.5 rounded-lg gold-gradient-bg text-emerald-royal font-bold text-sm cursor-pointer">
+              إغلاق اللوحة
+            </button>
+          </div>
+        </div>
+
+        <!-- نموذج إضافة / تعديل قول -->
+        <div class="p-4 sm:p-6 bg-ivory-dark border-b border-gold/30">
+          <form id="quoteForm" onsubmit="saveQuoteForm(event)" class="bg-white p-4 rounded-2xl border border-gold/40 shadow-sm mb-5">
+            <div class="flex items-center justify-between mb-3">
+              <h3 id="formTitle" class="font-bold text-emerald-royal text-sm sm:text-base">➕ إضافة قول أو رواية جديدة</h3>
+              <button type="button" id="cancelEditBtn" onclick="resetQuoteForm()" class="hidden text-xs text-red-600 hover:underline cursor-pointer">إلغاء التعديل</button>
+            </div>
+            <input type="hidden" id="editQuoteId" value="" />
+            <div class="grid grid-cols-1 md:grid-cols-12 gap-3">
+              <div class="md:col-span-6">
+                <label class="block text-xs font-bold text-emerald-royal/80 mb-1">نص القول الشريف *</label>
+                <textarea id="inputQuoteText" rows="2" required placeholder="أدخل نص كلام أمير المؤمنين عليه السلام..." class="w-full px-3 py-2 rounded-xl border border-beige-dark focus:border-gold focus:outline-none font-amiri text-lg"></textarea>
+              </div>
+              <div class="md:col-span-3">
+                <label class="block text-xs font-bold text-emerald-royal/80 mb-1">المصدر الدقيق *</label>
+                <input type="text" id="inputQuoteSource" required placeholder="مثال: نهج البلاغة — الحكمة رقم ١" class="w-full px-3 py-2 rounded-xl border border-beige-dark focus:border-gold focus:outline-none text-sm" />
+              </div>
+              <div class="md:col-span-3 flex flex-col justify-between">
+                <div>
+                  <label class="block text-xs font-bold text-emerald-royal/80 mb-1">التصنيف</label>
+                  <select id="inputQuoteCategory" class="w-full px-3 py-2 rounded-xl border border-beige-dark focus:border-gold focus:outline-none text-sm bg-white">
+                    <option value="الحكمة">الحكمة</option>
+                    <option value="الأخلاق">الأخلاق</option>
+                    <option value="العلم">العلم</option>
+                    <option value="الصبر">الصبر</option>
+                    <option value="التقوى">التقوى</option>
+                    <option value="العدل">العدل</option>
+                    <option value="التعامل مع الناس">التعامل مع الناس</option>
+                  </select>
+                </div>
+                <div class="flex items-center justify-between mt-2">
+                  <label class="inline-flex items-center gap-1.5 text-xs font-medium cursor-pointer">
+                    <input type="checkbox" id="inputQuoteActive" checked class="accent-emerald-royal w-4 h-4" />
+                    <span>مفعّل للزوار</span>
+                  </label>
+                  <button type="submit" id="saveQuoteBtn" class="px-4 py-2 rounded-xl emerald-gradient-bg text-gold-light font-bold text-xs sm:text-sm hover:opacity-95 cursor-pointer">
+                    حفظ القول
+                  </button>
+                </div>
+              </div>
+            </div>
+          </form>
+
+          <!-- شريط البحث والتصفية -->
+          <div class="flex flex-col sm:flex-row gap-3 items-center justify-between">
+            <div class="relative w-full sm:w-80">
+              <input type="text" id="adminSearchInput" oninput="renderAdminTable()" placeholder="ابحث في نص القول أو المصدر..." class="w-full pl-4 pr-9 py-2 rounded-xl bg-white border border-gold/40 text-sm focus:outline-none focus:border-gold" />
+              <span class="absolute right-3 top-2.5 text-emerald-royal/50 text-sm">🔍</span>
+            </div>
+            <div class="flex flex-wrap items-center gap-2 w-full sm:w-auto">
+              <select id="adminCategoryFilter" onchange="renderAdminTable()" class="px-3 py-2 rounded-xl bg-white border border-gold/40 text-xs sm:text-sm">
+                <option value="ALL">جميع التصنيفات</option>
+                <option value="الحكمة">الحكمة</option>
+                <option value="الأخلاق">الأخلاق</option>
+                <option value="العلم">العلم</option>
+                <option value="الصبر">الصبر</option>
+                <option value="التقوى">التقوى</option>
+                <option value="العدل">العدل</option>
+                <option value="التعامل مع الناس">التعامل مع الناس</option>
+              </select>
+              <select id="adminStatusFilter" onchange="renderAdminTable()" class="px-3 py-2 rounded-xl bg-white border border-gold/40 text-xs sm:text-sm">
+                <option value="ALL">جميع الحالات</option>
+                <option value="ACTIVE">المفعّلة فقط</option>
+                <option value="INACTIVE">المعطّلة فقط</option>
+              </select>
+              <span id="adminCountLabel" class="text-xs font-bold text-emerald-royal px-2"></span>
+            </div>
+          </div>
+        </div>
+
+        <!-- جدول الأقوال -->
+        <div class="p-4 sm:p-6 overflow-x-auto flex-grow">
+          <table class="w-full text-right border-collapse">
+            <thead>
+              <tr class="border-b-2 border-gold/40 text-xs text-emerald-royal/75">
+                <th class="py-2.5 px-3 w-12">#</th>
+                <th class="py-2.5 px-3">نص القول</th>
+                <th class="py-2.5 px-3 w-52">المصدر</th>
+                <th class="py-2.5 px-3 w-28">التصنيف</th>
+                <th class="py-2.5 px-3 w-24 text-center">الحالة</th>
+                <th class="py-2.5 px-3 w-48 text-center">إجراءات</th>
+              </tr>
+            </thead>
+            <tbody id="adminQuotesTableBody" class="divide-y divide-beige-dark text-sm">
+              <!-- يتم ملؤها ديناميكياً -->
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ========================================================= -->
+  <!-- 6. نوافذ الإشعارات والتأكيد المخصصة (بدلاً من alert)      -->
+  <!-- ========================================================= -->
+  <div id="toastContainer" class="fixed bottom-5 right-5 z-[60] flex flex-col gap-2 pointer-events-none"></div>
+
+  <div id="customConfirmModal" class="fixed inset-0 z-[70] hidden items-center justify-center p-4 bg-emerald-royal/75 backdrop-blur-sm">
+    <div class="bg-ivory-light border-2 border-gold rounded-2xl max-w-sm w-full p-6 text-center shadow-2xl">
+      <p id="confirmMessageText" class="text-emerald-royal font-medium mb-5 leading-relaxed"></p>
+      <div class="flex gap-3 justify-center">
+        <button id="confirmYesBtn" class="px-5 py-2 rounded-xl bg-red-600 hover:bg-red-700 text-white font-bold text-sm cursor-pointer">نعم، متابعة</button>
+        <button onclick="closeCustomConfirm()" class="px-5 py-2 rounded-xl bg-beige-light hover:bg-beige text-emerald-royal font-bold text-sm cursor-pointer">إلغاء</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ========================================================= -->
+  <!-- المنطق البرمجي الكامل وقاعدة البيانات (100 قول موثق)      -->
+  <!-- ========================================================= -->
+  <script>
+    /**
+     * إعداد الشعار المعتمد مع بديل متجهي آمن عند فشل التحميل أو حظر CORS
+     */
+    const LOGO_URL = "https://up6.cc/2026/12/179720114067451.jpg";
+    const FALLBACK_LOGO_SVG = "data:image/svg+xml;utf8," + encodeURIComponent(`
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+        <defs>
+          <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#9E7814"/>
+            <stop offset="50%" stop-color="#D4AF37"/>
+            <stop offset="100%" stop-color="#8F6B0E"/>
+          </linearGradient>
+        </defs>
+        <circle cx="100" cy="100" r="90" fill="none" stroke="url(#goldGrad)" stroke-width="3" stroke-dasharray="6 4"/>
+        <polygon points="100,18 122,42 156,42 156,76 180,100 156,124 156,158 122,158 100,182 78,158 44,158 44,124 20,100 44,76 44,42 78,42" fill="none" stroke="#143D33" stroke-width="3"/>
+        <text x="100" y="96" text-anchor="middle" fill="#143D33" font-family="sans-serif" font-weight="bold" font-size="22">هذه رسالته</text>
+        <text x="100" y="124" text-anchor="middle" fill="#9E7814" font-family="sans-serif" font-weight="bold" font-size="20">لك ✦</text>
+      </svg>
+    `);
+
+    // نسخة محملة مسبقاً بـ crossOrigin لتسهيل الرسم على Canvas دون تلويث السياق
+    let canvasReadyLogo = null;
+
+    function initLogos() {
+      const targets = document.querySelectorAll('[data-logo-target="true"]');
+      targets.forEach(img => {
+        img.onerror = function() {
+          if (this.getAttribute('src') !== FALLBACK_LOGO_SVG) {
+            this.setAttribute('src', FALLBACK_LOGO_SVG);
+          }
+        };
+        img.setAttribute('src', LOGO_URL);
+      });
+
+      const preloader = new Image();
+      preloader.crossOrigin = "anonymous";
+      preloader.onload = function() {
+        canvasReadyLogo = preloader;
+      };
+      preloader.onerror = function() {
+        // نحاول تحميله بدون crossOrigin للعرض أو الاعتماد على عنصر الصفحة
+        const fallbackImg = document.getElementById('committeeLogoImg');
+        if (fallbackImg && fallbackImg.complete && fallbackImg.naturalWidth > 0) {
+          canvasReadyLogo = fallbackImg;
+        }
+      };
+      preloader.src = LOGO_URL;
+    }
+
+    /**
+     * قاعدة البيانات الأساسية: 100 قول وحكمة موثقة من نهج البلاغة ومصادر الحديث المعتمدة
+     * مفصولة في هيكل بيانات نظيف: { id, text, source, category, active }
+     */
+    const DEFAULT_QUOTES_DB = [
+      { id: 1, text: "كُنْ فِي الْفِتْنَةِ كَابْنِ اللَّبُونِ، لَا ظَهْرٌ فَيُرْكَبَ، وَلَا ضَرْعٌ فَيُحْلَبَ.", source: "نهج البلاغة — الحكمة رقم ١", category: "الحكمة", active: true },
+      { id: 2, text: "أَزْرَى بِنَفْسِهِ مَنِ اسْتَشْعَرَ الطَّمَعَ، وَرَضِيَ بِالذُّلِّ مَنْ كَشَفَ عَنْ ضُرِّهِ، وَهَانَتْ عَلَيْهِ نَفْسُهُ مَنْ أَمَّرَ عَلَيْهَا لِسَانَهُ.", source: "نهج البلاغة — الحكمة رقم ٢", category: "الأخلاق", active: true },
+      { id: 3, text: "الْبُخْلُ عَارٌ، وَالْجُبْنُ مَنْقَصَةٌ، وَالْفَقْرُ يُخْرِسُ الْفَطِنَ عَنْ حُجَّتِهِ، وَالْمُقِلُّ غَرِيبٌ فِي بَلْدَتِهِ.", source: "نهج البلاغة — الحكمة رقم ٣", category: "الحكمة", active: true },
+      { id: 4, text: "الْعَجْزُ آفَةٌ، وَالصَّبْرُ شَجَاعَةٌ، وَالزُّهْدُ ثَرْوَةٌ، وَالْوَرَعُ جُنَّةٌ، وَنِعْمَ الْقَرِينُ الرِّضَى.", source: "نهج البلاغة — الحكمة رقم ٤", category: "الصبر", active: true },
+      { id: 5, text: "الْعِلْمُ وِرَاثَةٌ كَرِيمَةٌ، وَالْآدَابُ حُلَلٌ مُجَدَّدَةٌ، وَالْفِكْرُ مِرْآةٌ صَافِيَةٌ.", source: "نهج البلاغة — الحكمة رقم ٥", category: "العلم", active: true },
+      { id: 6, text: "صَدْرُ الْعَاقِلِ صُنْدُوقُ سِرِّهِ، وَالْبَشَاشَةُ حِبَالَةُ الْمَوَدَّةِ، وَالِاحْتِمَالُ قَبْرُ الْعُيُوبِ.", source: "نهج البلاغة — الحكمة رقم ٦", category: "التعامل مع الناس", active: true },
+      { id: 7, text: "الصَّدَقَةُ دَوَاءٌ مُنْجِحٌ، وَأَعْمَالُ الْعِبَادِ فِي عَاجِلِهِمْ نُصْبُ أَعْيُنِهِمْ فِي آجِلِهِمْ.", source: "نهج البلاغة — الحكمة رقم ٧", category: "التقوى", active: true },
+      { id: 8, text: "اعْجَبُوا لِهَذَا الْإِنْسَانِ يَنْظُرُ بِشَحْمٍ، وَيَتَكَلَّمُ بِلَحْمٍ، وَيَسْمَعُ بِعَظْمٍ، وَيَتَنَفَّسُ مِنْ خَرْمٍ.", source: "نهج البلاغة — الحكمة رقم ٨", category: "الحكمة", active: true },
+      { id: 9, text: "إِذَا أَقْبَلَتِ الدُّنْيَا عَلَى أَحَدٍ أَعَارَتْهُ مَحَاسِنَ غَيْرِهِ، وَإِذَا أَدْبَرَتْ عَنْهُ سَلَبَتْهُ مَحَاسِنَ نَفْسِهِ.", source: "نهج البلاغة — الحكمة رقم ٩", category: "الحكمة", active: true },
+      { id: 10, text: "خَالِطُوا النَّاسَ مُخَالَطَةً إِنْ مِتُّمْ مَعَهَا بَكَوْا عَلَيْكُمْ، وَإِنْ عِشْتُمْ حَنُّوا إِلَيْكُمْ.", source: "نهج البلاغة — الحكمة رقم ١٠", category: "التعامل مع الناس", active: true },
+      { id: 11, text: "إِذَا قَدَرْتَ عَلَى عَدُوِّكَ فَاجْعَلِ الْعَفْوَ عَنْهُ شُكْراً لِلْقُدْرَةِ عَلَيْهِ.", source: "نهج البلاغة — الحكمة رقم ١١", category: "الأخلاق", active: true },
+      { id: 12, text: "أَعْجَزُ النَّاسِ مَنْ عَجَزَ عَنِ اكْتِسَابِ الْإِخْوَانِ، وَأَعْجَزُ مِنْهُ مَنْ ضَيَّعَ مَنْ ظَفِرَ بِهِ مِنْهُمْ.", source: "نهج البلاغة — الحكمة رقم ١٢", category: "التعامل مع الناس", active: true },
+      { id: 13, text: "إِذَا وَصَلَتْ إِلَيْكُمْ أَطْرَافُ النِّعَمِ فَلَا تُنَفِّرُوا أَقْصَاهَا بِقِلَّةِ الشُّكْرِ.", source: "نهج البلاغة — الحكمة رقم ١٣", category: "التقوى", active: true },
+      { id: 14, text: "مَنْ أَبْطَأَ بِهِ عَمَلُهُ لَمْ يُسْرِعْ بِهِ نَسَبُهُ.", source: "نهج البلاغة — الحكمة رقم ٢٣", category: "العدل", active: true },
+      { id: 15, text: "مِنْ كَفَّارَاتِ الذُّنُوبِ الْعِظَامِ إِغَاثَةُ الْمَلْهُوفِ، وَالتَّنْفِيسُ عَنِ الْمَكْرُوبِ.", source: "نهج البلاغة — الحكمة رقم ٢٤", category: "التعامل مع الناس", active: true },
+      { id: 16, text: "يَا ابْنَ آدَمَ، إِذَا رَأَيْتَ رَبَّكَ سُبْحَانَهُ يُتَابِعُ عَلَيْكَ نِعَمَهُ وَأَنْتَ تَعْصِيهِ فَاحْذَرْهُ.", source: "نهج البلاغة — الحكمة رقم ٢٥", category: "التقوى", active: true },
+      { id: 17, text: "مَا أَضْمَرَ أَحَدٌ شَيْئاً إِلَّا ظَهَرَ فِي فَلَتَاتِ لِسَانِهِ وَصَفَحَاتِ وَجْهِهِ.", source: "نهج البلاغة — الحكمة رقم ٢٦", category: "الحكمة", active: true },
+      { id: 18, text: "امْشِ بِدَائِكَ مَا مَشَى بِكَ.", source: "نهج البلاغة — الحكمة رقم ٢٧", category: "الصبر", active: true },
+      { id: 19, text: "أَفْضَلُ الزُّهْدِ إِخْفَاءُ الزُّهْدِ.", source: "نهج البلاغة — الحكمة رقم ٢٨", category: "التقوى", active: true },
+      { id: 20, text: "إِذَا كُنْتَ فِي إِدْبَارٍ وَالْمَوْتُ فِي إِقْبَالٍ فَمَا أَسْرَعَ الْمُلْتَقَى.", source: "نهج البلاغة — الحكمة رقم ٢٩", category: "الحكمة", active: true },
+      { id: 21, text: "الْحَذَرَ الْحَذَرَ! فَوَاللَّهِ لَقَدْ سَتَرَ حَتَّى كَأَنَّهُ قَدْ غَفَرَ.", source: "نهج البلاغة — الحكمة رقم ٣٠", category: "التقوى", active: true },
+      { id: 22, text: "طُوبَى لِمَنْ ذَكَرَ الْمَعَادَ، وَعَمِلَ لِلْحِسَابِ، وَقَنِعَ بِالْكَفَافِ، وَرَضِيَ عَنِ اللَّهِ.", source: "نهج البلاغة — الحكمة رقم ٤٤", category: "التقوى", active: true },
+      { id: 23, text: "مَنْ حَذَّرَكَ كَمَنْ بَشَّرَكَ.", source: "نهج البلاغة — الحكمة رقم ٥٩", category: "التعامل مع الناس", active: true },
+      { id: 24, text: "لِسَانُ الْعَاقِلِ وَرَاءَ قَلْبِهِ، وَقَلْبُ الْأَحْمَقِ وَرَاءَ لِسَانِهِ.", source: "نهج البلاغة — الحكمة رقم ٤٠", category: "الحكمة", active: true },
+      { id: 25, text: "لَا غِنَى كَالْعَقْلِ، وَلَا فَقْرَ كَالْجَهْلِ، وَلَا مِيرَاثَ كَالْأَدَبِ، وَلَا ظَهِيرَ كَالْمُشَاوَرَةِ.", source: "نهج البلاغة — الحكمة رقم ٥٤", category: "العلم", active: true },
+      { id: 26, text: "الصَّبْرُ صَبْرَانِ: صَبْرٌ عَلَى مَا تَكْرَهُ، وَصَبْرٌ عَمَّا تُحِبُّ.", source: "نهج البلاغة — الحكمة رقم ٥٥", category: "الصبر", active: true },
+      { id: 27, text: "الْغِنَى فِي الْغُرْبَةِ وَطَنٌ، وَالْفَقْرُ فِي الْوَطَنِ غُرْبَةٌ.", source: "نهج البلاغة — الحكمة رقم ٥٦", category: "الحكمة", active: true },
+      { id: 28, text: "الْقَنَاعَةُ مَالٌ لَا يَنْفَدُ.", source: "نهج البلاغة — الحكمة رقم ٥٧", category: "الأخلاق", active: true },
+      { id: 29, text: "الْمَالُ مَادَّةُ الشَّهَوَاتِ.", source: "نهج البلاغة — الحكمة رقم ٥٨", category: "الحكمة", active: true },
+      { id: 30, text: "إِنَّ هَذِهِ الْقُلُوبَ تَمَلُّ كَمَا تَمَلُّ الْأَبْدَانُ، فَابْتَغُوا لَهَا طَرَائِفَ الْحِكْمَةِ.", source: "نهج البلاغة — الحكمة رقم ٩١", category: "الحكمة", active: true },
+      { id: 31, text: "قِيمَةُ كُلِّ امْرِئٍ مَا يُحْسِنُهُ.", source: "نهج البلاغة — الحكمة رقم ٨١", category: "العلم", active: true },
+      { id: 32, text: "تَكَلَّمُوا تُعْرَفُوا؛ فَإِنَّ الْمَرْءَ مَخْبُوءٌ تَحْتَ لِسَانِهِ.", source: "نهج البلاغة — الحكمة رقم ٣٩٢", category: "الحكمة", active: true },
+      { id: 33, text: "مَنْ نَصَبَ نَفْسَهُ لِلنَّاسِ إِمَاماً فَلْيَبْدَأْ بِتَعْلِيمِ نَفْسِهِ قَبْلَ تَعْلِيمِ غَيْرِهِ، وَلْيَكُنْ تَأْدِيبُهُ بِسِيرَتِهِ قَبْلَ تَأْدِيبِهِ بِلِسَانِهِ.", source: "نهج البلاغة — الحكمة رقم ٧٣", category: "العلم", active: true },
+      { id: 34, text: "نَفَسُ الْمَرْءِ خُطَاهُ إِلَى أَجَلِهِ.", source: "نهج البلاغة — الحكمة رقم ٧٤", category: "الحكمة", active: true },
+      { id: 35, text: "كُلُّ مَعْدُودٍ مُنْقَضٍ، وَكُلُّ مُتَوَقَّعٍ آتٍ.", source: "نهج البلاغة — الحكمة رقم ٧٥", category: "الحكمة", active: true },
+      { id: 36, text: "أَشَدُّ الذُّنُوبِ مَا اسْتَهَانَ بِهِ صَاحِبُهُ.", source: "نهج البلاغة — الحكمة رقم ٤٧٧", category: "التقوى", active: true },
+      { id: 37, text: "إِذَا تَمَّ الْعَقْلُ نَقَصَ الْكَلَامُ.", source: "نهج البلاغة — الحكمة رقم ٧١", category: "الحكمة", active: true },
+      { id: 38, text: "الدَّهْرُ يَوْمَانِ: يَوْمٌ لَكَ وَيَوْمٌ عَلَيْكَ؛ فَإِذَا كَانَ لَكَ فَلَا تَبْطَرْ، وَإِذَا كَانَ عَلَيْكَ فَاصْبِرْ.", source: "نهج البلاغة — الحكمة رقم ٣٩٦", category: "الصبر", active: true },
+      { id: 39, text: "أَحْبِبْ حَبِيبَكَ هَوْناً مَا عَسَى أَنْ يَكُونَ بَغِيضَكَ يَوْماً مَا، وَأَبْغِضْ بَغِيضَكَ هَوْناً مَا عَسَى أَنْ يَكُونَ حَبِيبَكَ يَوْماً مَا.", source: "نهج البلاغة — الحكمة رقم ٢٦٨", category: "التعامل مع الناس", active: true },
+      { id: 40, text: "مَنْ رَضِيَ عَنْ نَفْسِهِ كَثُرَ السَّاخِطُ عَلَيْهِ.", source: "نهج البلاغة — الحكمة رقم ٦", category: "الأخلاق", active: true },
+      { id: 41, text: "الْفُرْصَةُ تَمُرُّ مَرَّ السَّحَابِ، فَانْتَهِزُوا فُرَصَ الْخَيْرِ.", source: "نهج البلاغة — الحكمة رقم ٢١", category: "الحكمة", active: true },
+      { id: 42, text: "لَا يَسْتَحْيِيَنَّ أَحَدٌ إِذَا سُئِلَ عَمَّا لَا يَعْلَمُ أَنْ يَقُولَ: لَا أَعْلَمُ.", source: "نهج البلاغة — الحكمة رقم ٨٢", category: "العلم", active: true },
+      { id: 43, text: "مَا أَحْسَنَ تَوَاضُعَ الْأَغْنِيَاءِ لِلْفُقَرَاءِ طَلَباً لِمَا عِنْدَ اللَّهِ، وَأَحْسَنُ مِنْهُ تِيهُ الْفُقَرَاءِ عَلَى الْأَغْنِيَاءِ اتِّكَالاً عَلَى اللَّهِ.", source: "نهج البلاغة — الحكمة رقم ٤٠٦", category: "الأخلاق", active: true },
+      { id: 44, text: "مَنْ حَاسَبَ نَفْسَهُ رَبِحَ، وَمَنْ غَفَلَ عَنْهَا خَسِرَ.", source: "نهج البلاغة — الحكمة رقم ٢٠٨", category: "التقوى", active: true },
+      { id: 45, text: "الْحِلْمُ غِطَاءٌ سَاتِرٌ، وَالْعَقْلُ حُسَامٌ قَاطِعٌ؛ فَاسْتُرْ خَلَلَ خُلُقِكَ بِحِلْمِكَ، وَقَاتِلْ هَوَاكَ بِعَقْلِكَ.", source: "نهج البلاغة — الحكمة رقم ٤٢٤", category: "الأخلاق", active: true },
+      { id: 46, text: "أَغْنَى الْغِنَى الْعَقْلُ، وَأَكْبَرُ الْفَقْرِ الْحُمْقُ، وَأَوْحَشُ الْوَحْشَةِ الْعُجْبُ، وَأَكْرَمُ الْحَسَبِ حُسْنُ الْخُلُقِ.", source: "نهج البلاغة — الحكمة رقم ٣٨", category: "الأخلاق", active: true },
+      { id: 47, text: "يَا كُمَيْلُ، الْعِلْمُ خَيْرٌ مِنَ الْمَالِ؛ الْعِلْمُ يَحْرُسُكَ وَأَنْتَ تَحْرُسُ الْمَالَ، وَالْمَالُ تَنْقُصُهُ النَّفَقَةُ وَالْعِلْمُ يَزْكُو عَلَى الْإِنْفَاقِ.", source: "نهج البلاغة — الحكمة رقم ١٤٧", category: "العلم", active: true },
+      { id: 48, text: "النَّاسُ أَعْدَاءُ مَا جَهِلُوا.", source: "نهج البلاغة — الحكمة رقم ١٧٢", category: "العلم", active: true },
+      { id: 49, text: "مَنْ كَسَاهُ الْحَيَاءُ ثَوْبَهُ لَمْ يَرَ النَّاسُ عَيْبَهُ.", source: "نهج البلاغة — الحكمة رقم ٢٢٣", category: "الأخلاق", active: true },
+      { id: 50, text: "بِكَثْرَةِ الصَّمْتِ تَكُونُ الْهَيْبَةُ، وَبِالنَّصَفَةِ يَكْثُرُ الْمُوَاصِلُونَ، وَبِالْإِفْضَالِ تَعْظُمُ الْأَقْدَارُ.", source: "نهج البلاغة — الحكمة رقم ٢٢٤", category: "التعامل مع الناس", active: true },
+      { id: 51, text: "أَحْسِنُوا فِي عَقِبِ غَيْرِكُمْ تُحْفَظُوا فِي عَقِبِكُمْ.", source: "نهج البلاغة — الحكمة رقم ٢٢٧", category: "العدل", active: true },
+      { id: 52, text: "طُوبَى لِمَنْ ذَلَّ فِي نَفْسِهِ، وَطَابَ كَسْبُهُ، وَصَلَحَتْ سَرِيرَتُهُ، وَحَسُنَتْ خَلِيقَتُهُ، وَأَنْفَقَ الْفَضْلَ مِنْ مَالِهِ، وَأَمْسَكَ الْفَضْلَ مِنْ لِسَانِهِ.", source: "نهج البلاغة — الحكمة رقم ١٢٣", category: "الأخلاق", active: true },
+      { id: 53, text: "الْعَفَافُ زِينَةُ الْفَقْرِ، وَالشُّكْرُ زِينَةُ الْغِنَى.", source: "نهج البلاغة — الحكمة رقم ٦٨", category: "الأخلاق", active: true },
+      { id: 54, text: "يَوْمُ الْمَظْلُومِ عَلَى الظَّالِمِ أَشَدُّ مِنْ يَوْمِ الظَّالِمِ عَلَى الْمَظْلُومِ.", source: "نهج البلاغة — الحكمة رقم ٢٤١", category: "العدل", active: true },
+      { id: 55, text: "الْكَرَمُ أَعْطَفُ مِنَ الرَّحِمِ.", source: "نهج البلاغة — الحكمة رقم ٢٥١", category: "الأخلاق", active: true },
+      { id: 56, text: "مَنْ ظَنَّ بِكَ خَيْراً فَصَدِّقْ ظَنَّهُ.", source: "نهج البلاغة — الحكمة رقم ٢٤٨", category: "التعامل مع الناس", active: true },
+      { id: 57, text: "أَفْضَلُ الْأَعْمَالِ مَا أَكْرَهْتَ نَفْسَكَ عَلَيْهِ.", source: "نهج البلاغة — الحكمة رقم ٢٤٩", category: "التقوى", active: true },
+      { id: 58, text: "الرِّزْقُ رِزْقَانِ: رِزْقٌ تَطْلُبُهُ، وَرِزْقٌ يَطْلُبُكَ؛ فَإِنْ لَمْ تَأْتِهِ أَتَاكَ.", source: "نهج البلاغة — الحكمة رقم ٣٧٩", category: "الحكمة", active: true },
+      { id: 59, text: "فَلَا تَحْمِلْ هَمَّ يَوْمِكَ الَّذِي لَمْ يَأْتِكَ عَلَى يَوْمِكَ الَّذِي قَدْ أَتَاكَ؛ فَإِنَّهُ إِنْ يَكُ مِنْ عُمُرِكَ يَأْتِ اللَّهُ فِيهِ بِرِزْقِكَ.", source: "نهج البلاغة — الحكمة رقم ٣٧٩", category: "الصبر", active: true },
+      { id: 60, text: "كُنْ سَمْحاً وَلَا تَكُنْ مُبَذِّراً، وَكُنْ مُقَدِّراً وَلَا تَكُنْ مُقَتِّراً.", source: "نهج البلاغة — الحكمة رقم ٣٣", category: "الحكمة", active: true },
+      { id: 61, text: "أَشْرَفُ الْغِنَى تَرْكُ الْمُنَى.", source: "نهج البلاغة — الحكمة رقم ٣٤", category: "التقوى", active: true },
+      { id: 62, text: "مَنْ أَسْرَعَ إِلَى النَّاسِ بِمَا يَكْرَهُونَ قَالُوا فِيهِ بِمَا لَا يَعْلَمُونَ.", source: "نهج البلاغة — الحكمة رقم ٣٥", category: "التعامل مع الناس", active: true },
+      { id: 63, text: "مَنْ أَطَالَ الْأَمَلَ أَسَاءَ الْعَمَلَ.", source: "نهج البلاغة — الحكمة رقم ٣٦", category: "التقوى", active: true },
+      { id: 64, text: "الْبُخْلُ جَامِعٌ لِمَسَاوِئِ الْعُيُوبِ، وَهُوَ زِمَامٌ يُقَادُ بِهِ إِلَى كُلِّ سُوءٍ.", source: "نهج البلاغة — الحكمة رقم ٣٧٨", category: "الأخلاق", active: true },
+      { id: 65, text: "يَا بُنَيَّ، اجْعَلْ نَفْسَكَ مِيزَاناً فِيمَا بَيْنَكَ وَبَيْنَ غَيْرِكَ؛ فَأَحْبِبْ لِغَيْرِكَ مَا تُحِبُّ لِنَفْسِكَ، وَاكْرَهْ لَهُ مَا تَكْرَهُ لَهَا.", source: "نهج البلاغة — الكتاب رقم ٣١ (وصيته للإمام الحسن عليه السلام)", category: "العدل", active: true },
+      { id: 66, text: "وَلَا تَظْلِمْ كَمَا لَا تُحِبُّ أَنْ تُظْلَمَ، وَأَحْسِنْ كَمَا تُحِبُّ أَنْ يُحْسَنَ إِلَيْكَ.", source: "نهج البلاغة — الكتاب رقم ٣١", category: "العدل", active: true },
+      { id: 67, text: "الْعَدْلُ يَضَعُ الْأُمُورَ مَوَاضِعَهَا، وَالْجُودُ يُخْرِجُهَا مِنْ جِهَتِهَا؛ وَالْعَدْلُ سَائِسٌ عَامٌّ، وَالْجُودُ عَارِضٌ خَاصٌّ، فَالْعَدْلُ أَشْرَفُهُمَا وَأَفْضَلُهُمَا.", source: "نهج البلاغة — الحكمة رقم ٤٣٧", category: "العدل", active: true },
+      { id: 68, text: "مَا ظَفِرَ مَنْ ظَفِرَ الْإِثْمُ بِهِ، وَالْغَالِبُ بِالشَّرِّ مَغْلُوبٌ.", source: "نهج البلاغة — الحكمة رقم ٣٢٧", category: "العدل", active: true },
+      { id: 69, text: "لَا تَسْتَحِ مِنْ إِعْطَاءِ الْقَلِيلِ؛ فَإِنَّ الْحِرْمَانَ أَقَلُّ مِنْهُ.", source: "نهج البلاغة — الحكمة رقم ٦٧", category: "الأخلاق", active: true },
+      { id: 70, text: "رَحِمَ اللَّهُ امْرَأً أَحْيَا حَقّاً، وَأَمَاتَ بَاطِلاً، وَدَحَضَ الْجَوْرَ، وَأَقَامَ الْعَدْلَ.", source: "غرر الحكم ودرر الكلم — الحديث رقم ٥٢١١", category: "العدل", active: true },
+      { id: 71, text: "النَّاسُ صِنْفَانِ: إِمَّا أَخٌ لَكَ فِي الدِّينِ، وَإِمَّا نَظِيرٌ لَكَ فِي الْخَلْقِ.", source: "نهج البلاغة — الكتاب رقم ٥٣ (عهده لمالك الأشتر)", category: "التعامل مع الناس", active: true },
+      { id: 72, text: "وَأَشْعِرْ قَلْبَكَ الرَّحْمَةَ لِلرَّعِيَّةِ، وَالْمَحَبَّةَ لَهُمْ، وَاللُّطْفَ بِهِمْ.", source: "نهج البلاغة — الكتاب رقم ٥٣ (عهده لمالك الأشتر)", category: "العدل", active: true },
+      { id: 73, text: "إِنَّ أَفْضَلَ قُرَّةِ عَيْنِ الْوُلَاةِ اسْتِقَامَةُ الْعَدْلِ فِي الْبِلَادِ، وَظُهُورُ مَوَدَّةِ الرَّعِيَّةِ.", source: "نهج البلاغة — الكتاب رقم ٥٣", category: "العدل", active: true },
+      { id: 74, text: "إِيَّاكَ وَالْعَجَلَةَ بِالْأُمُورِ قَبْلَ أَوَانِهَا، أَوِ التَّسَقُّطَ فِيهَا عِنْدَ إِمْكَانِهَا.", source: "نهج البلاغة — الكتاب رقم ٥٣", category: "الحكمة", active: true },
+      { id: 75, text: "الْغَضَبُ شَرٌّ إِنْ أَطَعْتَهُ دَمَّرَ.", source: "غرر الحكم ودرر الكلم — الحديث رقم ٩٦٦", category: "الأخلاق", active: true },
+      { id: 76, text: "أَوَّلُ الْغَضَبِ جُنُونٌ، وَآخِرُهُ نَدَمٌ.", source: "نهج البلاغة — الحكمة رقم ٢٥٥", category: "الأخلاق", active: true },
+      { id: 77, text: "رُبَّمَا كَانَ الدَّوَاءُ دَاءً، وَالدَّاءُ دَوَاءً، وَرُبَّمَا نَصَحَ غَيْرُ النَّاصِحِ، وَغَشَّ الْمُسْتَنْصَحُ.", source: "نهج البلاغة — الحكمة رقم ٢٥٦", category: "الحكمة", active: true },
+      { id: 78, text: "مَنْ كَرُمَتْ عَلَيْهِ نَفْسُهُ هَانَتْ عَلَيْهِ شَهْوَتُهُ.", source: "نهج البلاغة — الحكمة رقم ٤٤٩", category: "التقوى", active: true },
+      { id: 79, text: "مَا أَكْثَرَ الْعِبَرَ وَأَقَلَّ الِاعْتِبَارَ!", source: "نهج البلاغة — الحكمة رقم ٢٩٧", category: "الحكمة", active: true },
+      { id: 80, text: "مَنْ بَالَغَ فِي الْخُصُومَةِ أَثِمَ، وَمَنْ قَصَّرَ فِيهَا ظُلِمَ، وَلَا يَسْتَطِيعُ أَنْ يَتَّقِيَ اللَّهَ مَنْ خَاصَمَ.", source: "نهج البلاغة — الحكمة رقم ٢٩٨", category: "التعامل مع الناس", active: true },
+      { id: 81, text: "لَا تَجْعَلَنَّ ذَرَبَ لِسَانِكَ عَلَى مَنْ أَنْطَقَكَ، وَبَلَاغَةَ قَوْلِكَ عَلَى مَنْ سَدَّدَكَ.", source: "نهج البلاغة — الحكمة رقم ٤١١", category: "الأخلاق", active: true },
+      { id: 82, text: "كَفَاكَ أَدَباً لِنَفْسِكَ اجْتِنَابُ مَا تَكْرَهُهُ مِنْ غَيْرِكَ.", source: "نهج البلاغة — الحكمة رقم ٤١٢", category: "الأخلاق", active: true },
+      { id: 83, text: "مَنْ صَبَرَ ظَفِرَ.", source: "غرر الحكم ودرر الكلم — الحديث رقم ٧٧٢٥", category: "الصبر", active: true },
+      { id: 84, text: "الصَّبْرُ كَفِيلٌ بِالظَّفَرِ.", source: "غرر الحكم ودرر الكلم — الحديث رقم ١٠٢٧", category: "الصبر", active: true },
+      { id: 85, text: "عِنْدَ تَنَاهِي الشِّدَّةِ تَكُونُ الْفُرْجَةُ، وَعِنْدَ تَضَايُقِ حَلَقِ الْبَلَاءِ يَكُونُ الرَّخَاءُ.", source: "غرر الحكم ودرر الكلم — الحديث رقم ٦٢٣٤", category: "الصبر", active: true },
+      { id: 86, text: "مَا جَفَّتِ الدُّمُوعُ إِلَّا لِقَسْوَةِ الْقُلُوبِ، وَمَا قَسَتِ الْقُلُوبُ إِلَّا لِكَثْرَةِ الذُّنُوبِ.", source: "علل الشرائع — ج ١ ص ٨١", category: "التقوى", active: true },
+      { id: 87, text: "الْعِلْمُ مَقْرُونٌ بِالْعَمَلِ؛ فَمَنْ عَلِمَ عَمِلَ، وَالْعِلْمُ يَهْتِفُ بِالْعَمَلِ فَإِنْ أَجَابَهُ وَإِلَّا ارْتَحَلَ عَنْهُ.", source: "نهج البلاغة — الحكمة رقم ٣٦٦", category: "العلم", active: true },
+      { id: 88, text: "إِنَّ أَوْلَى النَّاسِ بِالْأَنْبِيَاءِ أَعْلَمُهُمْ بِمَا جَاءُوا بِهِ.", source: "نهج البلاغة — الحكمة رقم ٩٦", category: "العلم", active: true },
+      { id: 89, text: "مَنْ وَقَّرَ عَالِماً فَقَدْ وَقَّرَ رَبَّهُ.", source: "غرر الحكم ودرر الكلم — الحديث رقم ٨٦٧٤", category: "العلم", active: true },
+      { id: 90, text: "الْحِكْمَةُ ضَالَّةُ الْمُؤْمِنِ، فَخُذِ الْحِكْمَةَ وَلَوْ مِنْ أَهْلِ النِّفَاقِ.", source: "نهج البلاغة — الحكمة رقم ٨٠", category: "العلم", active: true },
+      { id: 91, text: "لَا تَقُلْ مَا لَا تَعْلَمُ، بَلْ لَا تَقُلْ كُلَّ مَا تَعْلَمُ؛ فَإِنَّ اللَّهَ قَدْ فَرَضَ عَلَى جَوَارِحِكَ كُلِّهَا فَرَائِضَ يَحْتَجُّ بِهَا عَلَيْكَ يَوْمَ الْقِيَامَةِ.", source: "نهج البلاغة — الحكمة رقم ٣٨٢", category: "التقوى", active: true },
+      { id: 92, text: "احْذَرُوا صَوْلَةَ الْكَرِيمِ إِذَا جَاعَ، وَاللَّئِيمِ إِذَا شَبِعَ.", source: "نهج البلاغة — الحكمة رقم ٥١", category: "التعامل مع الناس", active: true },
+      { id: 93, text: "قُلُوبُ الرِّجَالِ وَحْشِيَّةٌ، فَمَنْ تَأَلَّفَهَا أَقْبَلَتْ عَلَيْهِ.", source: "نهج البلاغة — الحكمة رقم ٥٠", category: "التعامل مع الناس", active: true },
+      { id: 94, text: "عَيْبُكَ مَسْتُورٌ مَا أَسْعَدَكَ جَدُّكَ.", source: "نهج البلاغة — الحكمة رقم ٥٢", category: "الحكمة", active: true },
+      { id: 95, text: "أَوْلَى النَّاسِ بِالْعَفْوِ أَقْدَرُهُمْ عَلَى الْعُقُوبَةِ.", source: "نهج البلاغة — الحكمة رقم ٥٣", category: "الأخلاق", active: true },
+      { id: 96, text: "إِذَا أَقْبَلَتِ الدُّنْيَا عَلَى أَحَدٍ فَأَنْفِقْ مِنْهَا فَإِنَّهَا لَا تَفْنَى، وَإِذَا أَدْبَرَتْ عَنْكَ فَأَنْفِقْ مِنْهَا فَإِنَّهَا لَا تَبْقَى.", source: "تحف العقول — ص ٢١٦", category: "الحكمة", active: true },
+      { id: 97, text: "زَكَاةُ الْقُدْرَةِ الْإِنْصَافُ، وَزَكَاةُ الْجَمَالِ الْعَفَافُ، وَزَكَاةُ الظَّفَرِ الْإِحْسَانُ.", source: "غرر الحكم ودرر الكلم — الحديث رقم ٥٤٦١", category: "العدل", active: true },
+      { id: 98, text: "اعْمَلْ لِدُنْيَاكَ كَأَنَّكَ تَعِيشُ أَبَداً، وَاعْمَلْ لِآخِرَتِكَ كَأَنَّكَ تَمُوتُ غَداً.", source: "وسائل الشيعة — ج ١٧ ص ٦٦", category: "التقوى", active: true },
+      { id: 99, text: "مَنْ أَصْلَحَ مَا بَيْنَهُ وَبَيْنَ اللَّهِ أَصْلَحَ اللَّهُ مَا بَيْنَهُ وَبَيْنَ النَّاسِ، وَمَنْ أَصْلَحَ أَمْرَ آخِرَتِهِ أَصْلَحَ اللَّهُ لَهُ أَمْرَ دُنْيَاهُ.", source: "نهج البلاغة — الحكمة رقم ٨٩", category: "التقوى", active: true },
+      { id: 100, text: "اتَّقُوا مَعَاصِيَ اللَّهِ فِي الْخَلَوَاتِ؛ فَإِنَّ الشَّاهِدَ هُوَ الْحَاكِمُ.", source: "نهج البلاغة — الحكمة رقم ٣٢٤", category: "التقوى", active: true }
+    ];
+
+    // مفاتيح التخزين المحلي
+    const STORAGE_KEYS = {
+      QUOTES_DB: 'imam_ali_messages_db_v1',
+      SEEN_QUOTE_IDS: 'imam_ali_seen_quotes_v1',
+      CLICKED_NUMBERS: 'imam_ali_clicked_numbers_v1',
+      ADMIN_PASS: 'imam_ali_admin_pass_v1'
+    };
+
+    // حالة التطبيق
+    let quotesDatabase = [];
+    let seenQuoteIds = [];
+    let clickedNumbers = [];
+    let currentSelectedNumber = null;
+    let currentDisplayedQuote = null;
+    let qrCodeInstance = null;
+
+    /**
+     * تهيئة التطبيق عند تحميل الصفحة
+     */
+    window.addEventListener('DOMContentLoaded', () => {
+      initLogos();
+      loadAppState();
+      renderNumbersGrid();
+      updateCountersUI();
+    });
+
+    /**
+     * تحميل قاعدة البيانات وسجل الزائر من التخزين المحلي
+     */
+    function loadAppState() {
+      try {
+        const storedDb = localStorage.getItem(STORAGE_KEYS.QUOTES_DB);
+        if (storedDb) {
+          const parsed = JSON.parse(storedDb);
+          quotesDatabase = Array.isArray(parsed) && parsed.length > 0 ? parsed : [...DEFAULT_QUOTES_DB];
+        } else {
+          quotesDatabase = [...DEFAULT_QUOTES_DB];
+          saveDatabaseToStorage();
+        }
+
+        const storedSeen = localStorage.getItem(STORAGE_KEYS.SEEN_QUOTE_IDS);
+        seenQuoteIds = storedSeen ? JSON.parse(storedSeen) : [];
+
+        const storedNums = localStorage.getItem(STORAGE_KEYS.CLICKED_NUMBERS);
+        clickedNumbers = storedNums ? JSON.parse(storedNums) : [];
+      } catch (e) {
+        console.error('Error loading state:', e);
+        quotesDatabase = [...DEFAULT_QUOTES_DB];
+        seenQuoteIds = [];
+        clickedNumbers = [];
+      }
+    }
+
+    function saveDatabaseToStorage() {
+      try {
+        localStorage.setItem(STORAGE_KEYS.QUOTES_DB, JSON.stringify(quotesDatabase));
+      } catch (e) {
+        console.error('Storage error:', e);
+      }
+    }
+
+    function saveVisitorHistory() {
+      try {
+        localStorage.setItem(STORAGE_KEYS.SEEN_QUOTE_IDS, JSON.stringify(seenQuoteIds));
+        localStorage.setItem(STORAGE_KEYS.CLICKED_NUMBERS, JSON.stringify(clickedNumbers));
+      } catch (e) {
+        console.error('History storage error:', e);
+      }
+    }
+
+    /**
+     * توليد شبكة الأرقام من 1 إلى 100 فور التحميل
+     */
+    function renderNumbersGrid() {
+      const grid = document.getElementById('numbersGrid');
+      if (!grid) return;
+      grid.innerHTML = '';
+
+      for (let num = 1; num <= 100; num++) {
+        const isVisited = clickedNumbers.includes(num);
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.setAttribute('aria-label', `اختر الرقم ${num}`);
+        btn.className = `num-tile aspect-square rounded-2xl border border-gold/45 bg-ivory-light flex flex-col items-center justify-center shadow-sm cursor-pointer select-none ${isVisited ? 'visited' : ''}`;
+
+        btn.innerHTML = `
+          <span class="font-amiri text-xl sm:text-2xl font-bold text-emerald-royal leading-none">${toArabicDigits(num)}</span>
+          <span class="text-[10px] text-gold-dark/85 mt-1 font-medium">${isVisited ? '✦' : '•'}</span>
+        `;
+
+        btn.addEventListener('click', () => handleNumberClick(num));
+        grid.appendChild(btn);
+      }
+    }
+
+    /**
+     * تحويل الأرقام إلى أرقام عربية مشرقية
+     */
+    function toArabicDigits(num) {
+      const arabicDigits = ['٠', '١', '٢', '٣', '٤', '٥', '٦', '٧', '٨', '٩'];
+      return String(num).replace(/\d/g, d => arabicDigits[d]);
+    }
+
+    /**
+     * توليد عدد عشوائي حقيقي باستخدام crypto.getRandomValues
+     */
+    function getCryptoRandomInt(maxExclusive) {
+      if (window.crypto && window.crypto.getRandomValues) {
+        const array = new Uint32Array(1);
+        window.crypto.getRandomValues(array);
+        return array[0] % maxExclusive;
+      }
+      return Math.floor(Math.random() * maxExclusive);
+    }
+
+    /**
+     * معالجة الضغط على رقم من الشبكة:
+     * اختيار عشوائي حقيقي غير متكرر دون ربط الرقم برسالة ثابتة
+     */
+    function handleNumberClick(num) {
+      currentSelectedNumber = num;
+
+      if (!clickedNumbers.includes(num)) {
+        clickedNumbers.push(num);
+        saveVisitorHistory();
+        renderNumbersGrid();
+      }
+
+      const activeQuotes = quotesDatabase.filter(q => q.active !== false);
+      if (activeQuotes.length === 0) {
+        showToast('لا توجد أقوال مفعّلة حالياً في قاعدة البيانات.', 'error');
+        return;
+      }
+
+      // تصفية الأقوال التي لم تظهر للزائر بعد
+      let unseenQuotes = activeQuotes.filter(q => !seenQuoteIds.includes(q.id));
+
+      // عند استنفاد جميع الرسائل المتاحة
+      if (unseenQuotes.length === 0) {
+        openCompletionModal();
+        return;
+      }
+
+      // تجنب ظهور نفس الرسالة مرتين متتاليتين إن أمكن
+      if (unseenQuotes.length > 1 && currentDisplayedQuote) {
+        unseenQuotes = unseenQuotes.filter(q => q.id !== currentDisplayedQuote.id);
+      }
+
+      const randomIndex = getCryptoRandomInt(unseenQuotes.length);
+      const selectedQuote = unseenQuotes[randomIndex];
+
+      if (!seenQuoteIds.includes(selectedQuote.id)) {
+        seenQuoteIds.push(selectedQuote.id);
+        saveVisitorHistory();
+      }
+
+      currentDisplayedQuote = selectedQuote;
+      updateCountersUI();
+      displayQuoteInModal(selectedQuote, num);
+    }
+
+    /**
+     * عرض الرسالة داخل البطاقة المنبثقة
+     */
+    function displayQuoteInModal(quote, chosenNumber) {
+      const modal = document.getElementById('messageModal');
+      const quoteTextEl = document.getElementById('quoteText');
+      const quoteSourceEl = document.getElementById('quoteSource');
+      const quoteCategoryEl = document.getElementById('quoteCategoryBadge');
+      const numberBadgeEl = document.getElementById('chosenNumberBadge');
+      const quoteContainer = document.getElementById('quoteContainer');
+
+      quoteContainer.classList.remove('animate-quote-text');
+      void quoteContainer.offsetWidth;
+      quoteContainer.classList.add('animate-quote-text');
+
+      numberBadgeEl.textContent = `اختيارك: ${toArabicDigits(chosenNumber)}`;
+      quoteTextEl.textContent = `«${quote.text}»`;
+      quoteSourceEl.textContent = quote.source;
+      quoteCategoryEl.textContent = quote.category || 'الحكمة';
+
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeMessageModal() {
+      const modal = document.getElementById('messageModal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+      document.body.style.overflow = '';
+    }
+
+    /**
+     * اختيار رسالة أخرى مباشرة
+     */
+    function pickAnotherMessage() {
+      const randomNum = getCryptoRandomInt(100) + 1;
+      handleNumberClick(randomNum);
+    }
+
+    /**
+     * تحديث العدادات وشريط التقدم في الواجهة الرئيسية
+     */
+    function updateCountersUI() {
+      const activeQuotes = quotesDatabase.filter(q => q.active !== false);
+      const activeIds = new Set(activeQuotes.map(q => q.id));
+      const validSeenCount = seenQuoteIds.filter(id => activeIds.has(id)).length;
+      const totalActive = activeQuotes.length;
+
+      document.getElementById('seenCounter').textContent = toArabicDigits(validSeenCount);
+      document.getElementById('totalActiveCounter').textContent = toArabicDigits(totalActive);
+
+      const percentage = totalActive > 0 ? Math.min(100, Math.round((validSeenCount / totalActive) * 100)) : 0;
+      const barFill = document.getElementById('progressBarFill');
+      if (barFill) {
+        barFill.style.width = `${percentage}%`;
+      }
+
+      const resetBtn = document.getElementById('resetHistoryBtn');
+      if (validSeenCount > 0 || clickedNumbers.length > 0) {
+        resetBtn.classList.remove('hidden');
+        resetBtn.classList.add('inline-flex');
+      } else {
+        resetBtn.classList.add('hidden');
+        resetBtn.classList.remove('inline-flex');
+      }
+    }
+
+    /**
+     * نافذة إتمام جميع الرسائل وبدء دورة جديدة
+     */
+    function openCompletionModal() {
+      closeMessageModal();
+      const modal = document.getElementById('completionModal');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    }
+
+    function resetAndContinue() {
+      seenQuoteIds = [];
+      clickedNumbers = [];
+      saveVisitorHistory();
+      renderNumbersGrid();
+      updateCountersUI();
+      const modal = document.getElementById('completionModal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+      showToast('تم بدء دورة جديدة! اختر رقمك الآن.', 'success');
+      if (currentSelectedNumber) {
+        handleNumberClick(currentSelectedNumber);
+      }
+    }
+
+    function confirmResetHistory() {
+      openCustomConfirm('هل ترغب في تصفير سجل الرسائل التي ظهرت لك والبدء من جديد؟', () => {
+        seenQuoteIds = [];
+        clickedNumbers = [];
+        saveVisitorHistory();
+        renderNumbersGrid();
+        updateCountersUI();
+        showToast('تم تصفير سجلك بنجاح.', 'success');
+      });
+    }
+
+    /**
+     * مشاركة الرسالة عبر واتساب
+     */
+    function shareViaWhatsApp() {
+      if (!currentDisplayedQuote) return;
+
+      const siteUrl = window.location.href.split('#')[0];
+      const message = [
+        `✨ *هذه رسالته لك* ✨`,
+        `بمناسبة ذكرى مولد أمير المؤمنين الإمام علي بن أبي طالب (عليه السلام):`,
+        ``,
+        `«${currentDisplayedQuote.text}»`,
+        ``,
+        `— أمير المؤمنين علي بن أبي طالب (عليه السلام)`,
+        `📖 *المصدر:* ${currentDisplayedQuote.source}`,
+        ``,
+        `اختر رقمك واستلم رسالتك الخاصة عبر الرابط:`,
+        `${siteUrl}`
+      ].join('\n');
+
+      const whatsappUrl = `https://api.whatsapp.com/send?text=${encodeURIComponent(message)}`;
+      window.open(whatsappUrl, '_blank', 'noopener,noreferrer');
+    }
+
+    /**
+     * رسم الشعار بأمان داخل Canvas دون كسر التصدير عند حظر CORS
+     */
+    function drawLogoSafelyOnCanvas(ctx, centerX, centerY, targetHeight) {
+      const domImg = document.getElementById('committeeLogoImg');
+      const candidates = [canvasReadyLogo, domImg];
+
+      for (const candidate of candidates) {
+        if (candidate && candidate.complete && candidate.naturalWidth > 0 && candidate.naturalHeight > 0) {
+          try {
+            const aspectRatio = candidate.naturalWidth / candidate.naturalHeight;
+            const drawH = targetHeight;
+            const drawW = Math.min(280, Math.max(60, drawH * aspectRatio));
+            const drawX = centerX - drawW / 2;
+            const drawY = centerY - drawH / 2;
+            ctx.save();
+            ctx.drawImage(candidate, drawX, drawY, drawW, drawH);
+            ctx.restore();
+            return true;
+          } catch (err) {
+            // في حال حظر CORS على الصورة الخارجية، نكمل للبديل المتجهي بأمان
+          }
+        }
+      }
+      return false;
+    }
+
+    /**
+     * توليد بطاقة صورة عالية الدقة (1080x1350) وحفظها
+     */
+    function downloadQuoteImage() {
+      if (!currentDisplayedQuote) return;
+      showToast('جاري تجهيز البطاقة بجودة عالية...', 'info');
+
+      setTimeout(() => {
+        try {
+          const canvas = document.createElement('canvas');
+          const W = 1080;
+          const H = 1350;
+          canvas.width = W;
+          canvas.height = H;
+          const ctx = canvas.getContext('2d');
+
+          // 1. الخلفية العاجية الدافئة
+          const bgGrad = ctx.createLinearGradient(0, 0, W, H);
+          bgGrad.addColorStop(0, '#FDFBF7');
+          bgGrad.addColorStop(0.5, '#F8F2E4');
+          bgGrad.addColorStop(1, '#F3ECDD');
+          ctx.fillStyle = bgGrad;
+          ctx.fillRect(0, 0, W, H);
+
+          // 2. زخرفة هندسية خفيفة في الخلفية
+          ctx.save();
+          ctx.strokeStyle = 'rgba(197, 155, 39, 0.10)';
+          ctx.lineWidth = 2;
+          for (let x = 0; x <= W; x += 135) {
+            for (let y = 0; y <= H; y += 135) {
+              ctx.beginPath();
+              ctx.arc(x, y, 45, 0, Math.PI * 2);
+              ctx.stroke();
+              ctx.strokeRect(x - 32, y - 32, 64, 64);
+            }
+          }
+          ctx.restore();
+
+          // 3. الإطار الزمردي والذهبي الخارجي
+          ctx.strokeStyle = '#143D33';
+          ctx.lineWidth = 18;
+          ctx.strokeRect(36, 36, W - 72, H - 72);
+
+          ctx.strokeStyle = '#C59B27';
+          ctx.lineWidth = 5;
+          ctx.strokeRect(56, 56, W - 112, H - 112);
+
+          // 4. شريط علوي زمردي فخم
+          ctx.fillStyle = '#143D33';
+          roundRect(ctx, W / 2 - 260, 105, 520, 74, 37, true, false);
+          ctx.strokeStyle = '#C59B27';
+          ctx.lineWidth = 2.5;
+          roundRect(ctx, W / 2 - 260, 105, 520, 74, 37, false, true);
+
+          ctx.fillStyle = '#DFC16D';
+          ctx.font = 'bold 34px "Tajawal", sans-serif';
+          ctx.textAlign = 'center';
+          ctx.direction = 'rtl';
+          ctx.fillText('✦  هذه رسالته لك  ✦', W / 2, 154);
+
+          // 5. عنوان فرعي
+          ctx.fillStyle = '#7A5B0B';
+          ctx.font = 'bold 34px "Amiri", serif';
+          ctx.fillText('قال أمير المؤمنين الإمام علي بن أبي طالب (عليه السلام):', W / 2, 258);
+
+          // فاصل زخرفي علوي
+          drawOrnamentDivider(ctx, W / 2, 305);
+
+          // 6. رسم نص القول بتوزيع سطور تلقائي وموزون
+          const quoteFull = `«${currentDisplayedQuote.text}»`;
+          ctx.fillStyle = '#143D33';
+
+          let fontSize = 56;
+          if (quoteFull.length > 180) fontSize = 44;
+          else if (quoteFull.length > 110) fontSize = 50;
+
+          ctx.font = `bold ${fontSize}px "Amiri", serif`;
+          const maxTextWidth = W - 210;
+          const lines = wrapArabicText(ctx, quoteFull, maxTextWidth);
+          const lineHeight = fontSize * 1.65;
+          const totalTextHeight = lines.length * lineHeight;
+
+          const centerZoneTop = 345;
+          const centerZoneBottom = 945;
+          let startY = centerZoneTop + ((centerZoneBottom - centerZoneTop) - totalTextHeight) / 2 + fontSize * 0.8;
+
+          lines.forEach((line, idx) => {
+            ctx.fillText(line, W / 2, startY + idx * lineHeight);
+          });
+
+          // 7. فاصل زخرفي سفلي
+          drawOrnamentDivider(ctx, W / 2, 995);
+
+          // 8. صندوق المصدر الدقيق
+          ctx.fillStyle = 'rgba(255, 255, 255, 0.88)';
+          roundRect(ctx, 140, 1035, W - 280, 78, 20, true, false);
+          ctx.strokeStyle = '#C59B27';
+          ctx.lineWidth = 2;
+          roundRect(ctx, 140, 1035, W - 280, 78, 20, false, true);
+
+          ctx.fillStyle = '#143D33';
+          ctx.font = 'bold 30px "Amiri", serif';
+          ctx.fillText(`المصدر: ${currentDisplayedQuote.source}`, W / 2, 1084);
+
+          // 9. عبارة المناسبة والشعار في الأسفل
+          ctx.fillStyle = '#1B5244';
+          ctx.font = '500 23px "Tajawal", sans-serif';
+          ctx.fillText('بمناسبة ذكرى مولد أمير المؤمنين علي بن أبي طالب (عليه السلام)', W / 2, 1160);
+
+          drawLogoSafelyOnCanvas(ctx, W / 2, 1228, 78);
+
+          // تحميل الصورة
+          const link = document.createElement('a');
+          link.download = `رسالته-لك-${currentDisplayedQuote.id}.png`;
+          link.href = canvas.toDataURL('image/png', 1.0);
+          link.click();
+
+          showToast('تم حفظ البطاقة كصورة بنجاح!', 'success');
+        } catch (err) {
+          console.error(err);
+          showToast('تعذر إنشاء الصورة على هذا المتصفح.', 'error');
+        }
+      }, 100);
+    }
+
+    function wrapArabicText(ctx, text, maxWidth) {
+      const words = text.split(' ');
+      const lines = [];
+      let currentLine = words[0] || '';
+
+      for (let i = 1; i < words.length; i++) {
+        const word = words[i];
+        const width = ctx.measureText(currentLine + ' ' + word).width;
+        if (width < maxWidth) {
+          currentLine += ' ' + word;
+        } else {
+          lines.push(currentLine);
+          currentLine = word;
+        }
+      }
+      if (currentLine) lines.push(currentLine);
+      return lines;
+    }
+
+    function roundRect(ctx, x, y, width, height, radius, fill, stroke) {
+      ctx.beginPath();
+      ctx.moveTo(x + radius, y);
+      ctx.lineTo(x + width - radius, y);
+      ctx.quadraticCurveTo(x + width, y, x + width, y + radius);
+      ctx.lineTo(x + width, y + height - radius);
+      ctx.quadraticCurveTo(x + width, y + height, x + width - radius, y + height);
+      ctx.lineTo(x + radius, y + height);
+      ctx.quadraticCurveTo(x, y + height, x, y + height - radius);
+      ctx.lineTo(x, y + radius);
+      ctx.quadraticCurveTo(x, y, x + radius, y);
+      ctx.closePath();
+      if (fill) ctx.fill();
+      if (stroke) ctx.stroke();
+    }
+
+    function drawOrnamentDivider(ctx, centerX, y) {
+      ctx.save();
+      ctx.strokeStyle = '#C59B27';
+      ctx.lineWidth = 2;
+      ctx.beginPath();
+      ctx.moveTo(centerX - 180, y);
+      ctx.lineTo(centerX - 28, y);
+      ctx.moveTo(centerX + 28, y);
+      ctx.lineTo(centerX + 180, y);
+      ctx.stroke();
+
+      ctx.fillStyle = '#C59B27';
+      ctx.font = '24px serif';
+      ctx.textAlign = 'center';
+      ctx.fillText('❖', centerX, y + 8);
+      ctx.restore();
+    }
+
+    /**
+     * نافذة رمز الاستجابة السريع (QR Code)
+     */
+    function openQrModal() {
+      const modal = document.getElementById('qrModal');
+      const container = document.getElementById('qrcodeContainer');
+      const urlDisplay = document.getElementById('currentUrlDisplay');
+      const currentUrl = window.location.href.split('#')[0];
+
+      urlDisplay.textContent = currentUrl;
+      container.innerHTML = '';
+
+      if (typeof QRCode !== 'undefined') {
+        qrCodeInstance = new QRCode(container, {
+          text: currentUrl,
+          width: 200,
+          height: 200,
+          colorDark: '#143D33',
+          colorLight: '#FFFFFF',
+          correctLevel: QRCode.CorrectLevel.H
+        });
+      }
+
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    }
+
+    function closeQrModal() {
+      const modal = document.getElementById('qrModal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    }
+
+    function copySiteLink() {
+      const currentUrl = window.location.href.split('#')[0];
+      const tempInput = document.createElement('input');
+      tempInput.value = currentUrl;
+      document.body.appendChild(tempInput);
+      tempInput.select();
+      document.execCommand('copy');
+      document.body.removeChild(tempInput);
+      showToast('تم نسخ رابط الموقع بنجاح!', 'success');
+    }
+
+    function downloadQrPoster() {
+      const qrCanvas = document.querySelector('#qrcodeContainer canvas');
+      if (!qrCanvas) {
+        showToast('يرجى الانتظار حتى يكتمل توليد الرمز.', 'error');
+        return;
+      }
+
+      const poster = document.createElement('canvas');
+      poster.width = 800;
+      poster.height = 1040;
+      const ctx = poster.getContext('2d');
+
+      ctx.fillStyle = '#FBF8F1';
+      ctx.fillRect(0, 0, 800, 1040);
+
+      ctx.strokeStyle = '#143D33';
+      ctx.lineWidth = 14;
+      ctx.strokeRect(28, 28, 744, 984);
+
+      ctx.strokeStyle = '#C59B27';
+      ctx.lineWidth = 4;
+      ctx.strokeRect(44, 44, 712, 952);
+
+      ctx.fillStyle = '#143D33';
+      ctx.font = 'bold 54px "Aref Ruqaa", serif';
+      ctx.textAlign = 'center';
+      ctx.fillText('هذه رسالته لك', 400, 145);
+
+      ctx.fillStyle = '#7A5B0B';
+      ctx.font = 'bold 26px "Tajawal", sans-serif';
+      ctx.fillText('بمناسبة ذكرى مولد أمير المؤمنين الإمام علي (عليه السلام)', 400, 205);
+
+      ctx.fillStyle = '#FFFFFF';
+      roundRect(ctx, 210, 255, 380, 380, 24, true, false);
+      ctx.strokeStyle = '#C59B27';
+      ctx.lineWidth = 3;
+      roundRect(ctx, 210, 255, 380, 380, 24, false, true);
+
+      ctx.drawImage(qrCanvas, 240, 285, 320, 320);
+
+      ctx.fillStyle = '#143D33';
+      ctx.font = 'bold 28px "Tajawal", sans-serif';
+      ctx.fillText('امسح الرمز بكاميرا الجوال', 400, 705);
+      ctx.font = '500 24px "Tajawal", sans-serif';
+      ctx.fillText('واختر رقمًا لتستلم رسالتك من نور كلماته', 400, 748);
+
+      drawLogoSafelyOnCanvas(ctx, 400, 862, 88);
+
+      const link = document.createElement('a');
+      link.download = 'QR-هذه-رسالته-لك.png';
+      link.href = poster.toDataURL('image/png', 1.0);
+      link.click();
+      showToast('تم تحميل ملصق QR للطباعة!', 'success');
+    }
+
+    /**
+     * =========================================================
+     * لوحة الإدارة (Admin Dashboard)
+     * =========================================================
+     */
+    function openAdminAuth() {
+      document.getElementById('adminPasswordInput').value = '';
+      document.getElementById('adminAuthError').classList.add('hidden');
+      const modal = document.getElementById('adminAuthModal');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+      setTimeout(() => document.getElementById('adminPasswordInput').focus(), 100);
+    }
+
+    function closeAdminAuth() {
+      const modal = document.getElementById('adminAuthModal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    }
+
+    function handleAdminLogin(e) {
+      e.preventDefault();
+      const inputVal = document.getElementById('adminPasswordInput').value.trim();
+      const savedPass = localStorage.getItem(STORAGE_KEYS.ADMIN_PASS) || '13rajab';
+
+      if (inputVal === savedPass) {
+        closeAdminAuth();
+        openAdminDashboard();
+      } else {
+        document.getElementById('adminAuthError').classList.remove('hidden');
+      }
+    }
+
+    function openAdminDashboard() {
+      resetQuoteForm();
+      renderAdminTable();
+      const modal = document.getElementById('adminDashboardModal');
+      modal.classList.remove('hidden');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeAdminDashboard() {
+      const modal = document.getElementById('adminDashboardModal');
+      modal.classList.add('hidden');
+      document.body.style.overflow = '';
+      updateCountersUI();
+    }
+
+    function renderAdminTable() {
+      const tbody = document.getElementById('adminQuotesTableBody');
+      const searchQuery = document.getElementById('adminSearchInput').value.trim().toLowerCase();
+      const catFilter = document.getElementById('adminCategoryFilter').value;
+      const statusFilter = document.getElementById('adminStatusFilter').value;
+
+      const filtered = quotesDatabase.filter(q => {
+        const matchesSearch = !searchQuery ||
+          q.text.toLowerCase().includes(searchQuery) ||
+          q.source.toLowerCase().includes(searchQuery);
+        const matchesCat = catFilter === 'ALL' || q.category === catFilter;
+        const isActive = q.active !== false;
+        const matchesStatus = statusFilter === 'ALL' ||
+          (statusFilter === 'ACTIVE' && isActive) ||
+          (statusFilter === 'INACTIVE' && !isActive);
+
+        return matchesSearch && matchesCat && matchesStatus;
+      });
+
+      document.getElementById('adminCountLabel').textContent = `العدد: ${toArabicDigits(filtered.length)} من ${toArabicDigits(quotesDatabase.length)}`;
+
+      tbody.innerHTML = '';
+      filtered.forEach((quote, idx) => {
+        const isActive = quote.active !== false;
+        const tr = document.createElement('tr');
+        tr.className = `hover:bg-ivory-dark/60 transition ${!isActive ? 'opacity-55 bg-gray-100' : ''}`;
+
+        tr.innerHTML = `
+          <td class="py-3 px-3 font-bold text-emerald-royal/70">${toArabicDigits(idx + 1)}</td>
+          <td class="py-3 px-3 font-amiri text-lg text-emerald-royal leading-relaxed">${escapeHtml(quote.text)}</td>
+          <td class="py-3 px-3 text-xs font-medium text-emerald-royal/85">${escapeHtml(quote.source)}</td>
+          <td class="py-3 px-3">
+            <span class="inline-block px-2.5 py-1 rounded-lg bg-beige-light text-emerald-royal text-xs font-medium">${escapeHtml(quote.category || 'الحكمة')}</span>
+          </td>
+          <td class="py-3 px-3 text-center">
+            <button onclick="toggleQuoteStatus(${quote.id})" class="px-2.5 py-1 rounded-full text-xs font-bold cursor-pointer transition ${isActive ? 'bg-emerald-100 text-emerald-800 hover:bg-emerald-200' : 'bg-gray-200 text-gray-700 hover:bg-gray-300'}">
+              ${isActive ? 'مفعّل' : 'معطّل'}
+            </button>
+          </td>
+          <td class="py-3 px-3 text-center">
+            <div class="flex items-center justify-center gap-1.5">
+              <button onclick="previewAdminQuote(${quote.id})" title="معاينة" class="px-2.5 py-1 rounded-lg bg-ivory-dark hover:bg-gold hover:text-white text-emerald-royal text-xs border border-gold/40 cursor-pointer">معاينة</button>
+              <button onclick="editAdminQuote(${quote.id})" title="تعديل" class="px-2.5 py-1 rounded-lg bg-blue-50 hover:bg-blue-600 hover:text-white text-blue-800 text-xs border border-blue-200 cursor-pointer">تعديل</button>
+              <button onclick="deleteAdminQuote(${quote.id})" title="حذف" class="px-2.5 py-1 rounded-lg bg-red-50 hover:bg-red-600 hover:text-white text-red-700 text-xs border border-red-200 cursor-pointer">حذف</button>
+            </div>
+          </td>
+        `;
+        tbody.appendChild(tr);
+      });
+    }
+
+    function saveQuoteForm(e) {
+      e.preventDefault();
+      const editId = document.getElementById('editQuoteId').value;
+      const text = document.getElementById('inputQuoteText').value.trim();
+      const source = document.getElementById('inputQuoteSource').value.trim();
+      const category = document.getElementById('inputQuoteCategory').value;
+      const active = document.getElementById('inputQuoteActive').checked;
+
+      if (!text || !source) {
+        showToast('يرجى إدخال نص القول والمصدر الدقيق.', 'error');
+        return;
+      }
+
+      if (editId) {
+        const idx = quotesDatabase.findIndex(q => q.id === Number(editId));
+        if (idx !== -1) {
+          quotesDatabase[idx] = { ...quotesDatabase[idx], text, source, category, active };
+          showToast('تم تحديث القول بنجاح.', 'success');
+        }
+      } else {
+        const maxId = quotesDatabase.reduce((max, q) => Math.max(max, q.id), 0);
+        quotesDatabase.unshift({
+          id: maxId + 1,
+          text,
+          source,
+          category,
+          active
+        });
+        showToast('تمت إضافة القول الجديد إلى قاعدة البيانات.', 'success');
+      }
+
+      saveDatabaseToStorage();
+      resetQuoteForm();
+      renderAdminTable();
+      updateCountersUI();
+    }
+
+    function editAdminQuote(id) {
+      const quote = quotesDatabase.find(q => q.id === id);
+      if (!quote) return;
+
+      document.getElementById('editQuoteId').value = quote.id;
+      document.getElementById('inputQuoteText').value = quote.text;
+      document.getElementById('inputQuoteSource').value = quote.source;
+      document.getElementById('inputQuoteCategory').value = quote.category || 'الحكمة';
+      document.getElementById('inputQuoteActive').checked = quote.active !== false;
+
+      document.getElementById('formTitle').textContent = `✏️ تعديل القول رقم #${toArabicDigits(quote.id)}`;
+      document.getElementById('saveQuoteBtn').textContent = 'تحديث القول';
+      document.getElementById('cancelEditBtn').classList.remove('hidden');
+      document.getElementById('inputQuoteText').focus();
+    }
+
+    function resetQuoteForm() {
+      document.getElementById('editQuoteId').value = '';
+      document.getElementById('quoteForm').reset();
+      document.getElementById('inputQuoteActive').checked = true;
+      document.getElementById('formTitle').textContent = '➕ إضافة قول أو رواية جديدة';
+      document.getElementById('saveQuoteBtn').textContent = 'حفظ القول';
+      document.getElementById('cancelEditBtn').classList.add('hidden');
+    }
+
+    function toggleQuoteStatus(id) {
+      const quote = quotesDatabase.find(q => q.id === id);
+      if (!quote) return;
+      quote.active = quote.active === false ? true : false;
+      saveDatabaseToStorage();
+      renderAdminTable();
+      updateCountersUI();
+      showToast(quote.active ? 'تم تفعيل القول.' : 'تم تعطيل القول.', 'info');
+    }
+
+    function deleteAdminQuote(id) {
+      openCustomConfirm('هل أنت متأكد من حذف هذا القول نهائياً من قاعدة البيانات؟', () => {
+        quotesDatabase = quotesDatabase.filter(q => q.id !== id);
+        saveDatabaseToStorage();
+        renderAdminTable();
+        updateCountersUI();
+        showToast('تم حذف القول بنجاح.', 'success');
+      });
+    }
+
+    function previewAdminQuote(id) {
+      const quote = quotesDatabase.find(q => q.id === id);
+      if (!quote) return;
+      currentDisplayedQuote = quote;
+      displayQuoteInModal(quote, 1);
+    }
+
+    function exportDatabaseJson() {
+      const dataStr = JSON.stringify(quotesDatabase, null, 2);
+      const blob = new Blob([dataStr], { type: 'application/json' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = 'imam-ali-quotes-db.json';
+      a.click();
+      URL.revokeObjectURL(url);
+      showToast('تم تصدير قاعدة البيانات بصيغة JSON.', 'success');
+    }
+
+    function importDatabaseJson(event) {
+      const file = event.target.files[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = function(e) {
+        try {
+          const imported = JSON.parse(e.target.result);
+          if (Array.isArray(imported) && imported.length > 0 && imported[0].text && imported[0].source) {
+            quotesDatabase = imported;
+            saveDatabaseToStorage();
+            renderAdminTable();
+            updateCountersUI();
+            showToast(`تم استيراد ${imported.length} قول بنجاح!`, 'success');
+          } else {
+            showToast('صيغة الملف غير صالحة. يجب أن يحتوي على مصفوفة أقوال ومصادر.', 'error');
+          }
+        } catch (err) {
+          showToast('حدث خطأ أثناء قراءة ملف JSON.', 'error');
+        }
+      };
+      reader.readAsText(file);
+      event.target.value = '';
+    }
+
+    function resetDefaultDatabase() {
+      openCustomConfirm('هل تريد استعادة قاعدة البيانات الافتراضية المكونة من ١٠٠ قول موثق؟ سيتم استبدال التعديلات الحالية.', () => {
+        quotesDatabase = [...DEFAULT_QUOTES_DB];
+        saveDatabaseToStorage();
+        renderAdminTable();
+        updateCountersUI();
+        showToast('تمت استعادة قاعدة البيانات الافتراضية (١٠٠ قول).', 'success');
+      });
+    }
+
+    /**
+     * =========================================================
+     * أدوات مساعدة: الإشعارات، نافذة التأكيد، والحماية من XSS
+     * =========================================================
+     */
+    function escapeHtml(str) {
+      const div = document.createElement('div');
+      div.textContent = str;
+      return div.innerHTML;
+    }
+
+    function showToast(message, type = 'info') {
+      const container = document.getElementById('toastContainer');
+      const toast = document.createElement('div');
+
+      const colors = {
+        success: 'bg-emerald-royal text-gold-light border-gold',
+        error: 'bg-red-800 text-white border-red-400',
+        info: 'bg-ivory-light text-emerald-royal border-gold'
+      };
+
+      toast.className = `pointer-events-auto px-4 py-3 rounded-2xl border shadow-lg text-sm font-medium flex items-center gap-2 transition-all duration-300 transform translate-y-2 opacity-0 ${colors[type] || colors.info}`;
+      toast.innerHTML = `<span>✦</span><span>${escapeHtml(message)}</span>`;
+
+      container.appendChild(toast);
+      requestAnimationFrame(() => {
+        toast.classList.remove('translate-y-2', 'opacity-0');
+      });
+
+      setTimeout(() => {
+        toast.classList.add('opacity-0', 'translate-y-2');
+        setTimeout(() => toast.remove(), 300);
+      }, 3200);
+    }
+
+    let confirmCallback = null;
+    function openCustomConfirm(message, onConfirm) {
+      document.getElementById('confirmMessageText').textContent = message;
+      confirmCallback = onConfirm;
+      const modal = document.getElementById('customConfirmModal');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    }
+
+    function closeCustomConfirm() {
+      const modal = document.getElementById('customConfirmModal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+      confirmCallback = null;
+    }
+
+    document.getElementById('confirmYesBtn').addEventListener('click', () => {
+      if (typeof confirmCallback === 'function') {
+        confirmCallback();
+      }
+      closeCustomConfirm();
+    });
+
+    // إغلاق النوافذ بالضغط على زر Escape
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') {
+        closeMessageModal();
+        closeQrModal();
+        closeAdminAuth();
+        closeCustomConfirm();
+      }
+    });
+  </script>
+</body>
+</html>
