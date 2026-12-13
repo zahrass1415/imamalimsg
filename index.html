@@ -188,7 +188,7 @@
         <img id="committeeLogoImg"
              data-logo-target="true"
              src="https://up6.cc/2026/12/179720114067451.jpg"
-             alt="شعار اللجنة"
+             alt="شعار اللجنة الكاظمية بالملاحة"
              class="max-w-full max-h-full w-auto h-auto object-contain select-none" />
       </div>
     </div>
@@ -196,7 +196,7 @@
     <!-- شارة التهنئة بالمولد المبارك -->
     <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-emerald-royal text-ivory border border-gold/60 shadow-md mb-4">
       <span class="text-gold-light text-sm">✦</span>
-      <span class="text-xs sm:text-sm font-medium tracking-wide">اللجنة الكاظمية بالملاحة تبارك لكم ذكرى ولادة وليد الكعبة، أمير المؤمنين الإمام علي بن أبي طالب (عليه السلام)</span>
+      <span class="text-xs sm:text-sm font-medium tracking-wide">نبارك لكم ذكرى ولادة وليد الكعبة، أمير المؤمنين الإمام علي بن أبي طالب (عليه السلام)</span>
       <span class="text-gold-light text-sm">✦</span>
     </div>
 
@@ -281,18 +281,18 @@
         <div class="w-14 h-14 sm:w-16 sm:h-16 rounded-full bg-ivory-light border border-gold/75 p-1.5 flex items-center justify-center shrink-0 shadow-sm overflow-hidden">
           <img data-logo-target="true"
                src="https://up6.cc/2026/12/179720114067451.jpg"
-               alt="شعار اللجنة"
+               alt="شعار اللجنة الكاظمية بالملاحة"
                class="max-w-full max-h-full w-auto h-auto object-contain select-none" />
         </div>
         <div>
           <p class="font-ruqaa text-2xl text-gold-light">هذه رسالته لك</p>
           <p class="text-xs text-ivory/80 mt-1">
-            مبادرة رقمية لنشر نور حكم أمير المؤمنين الإمام علي بن أبي طالب (عليه السلام) في ذكرى مولده الشريف
+            مبادرة رقمية لنشر نور حكم أمير المؤمنين الإمام علي بن أبي طالب (عليه السلام) — إعداد إعلام اللجنة الكاظمية بالملاحة
           </p>
         </div>
       </div>
 
-      <!-- أزرار التذييل: مشاركة الموقع في واتساب، QR Code، وإدارة المحتوى -->
+      <!-- أزرار التذييل: مشاركة الموقع، QR Code، وإدارة المحتوى -->
       <div class="flex flex-wrap items-center justify-center gap-3">
         <button onclick="shareSiteViaWhatsApp()" class="flex items-center gap-1.5 bg-[#1E7E48] hover:bg-[#18683B] text-white border border-gold/50 px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold transition active:scale-95 cursor-pointer shadow-sm">
           <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24">
@@ -361,8 +361,8 @@
             <div class="h-[1px] w-14 bg-gold/50"></div>
           </div>
 
-          <!-- مصدر القول والتصنيف -->
-          <div class="text-center mb-7">
+          <!-- مصدر القول والتصنيف وحقوق الإعداد -->
+          <div class="text-center mb-6">
             <div class="inline-block bg-white/95 border border-gold/45 rounded-xl px-4 py-2 shadow-sm">
               <span class="text-xs text-gold-dark font-bold block sm:inline">المصدر: </span>
               <span id="quoteSource" class="text-sm sm:text-base font-amiri font-bold text-emerald-royal">
@@ -372,7 +372,7 @@
                 الحكمة
               </span>
             </div>
-            <p class="text-xs text-emerald-royal/80 font-medium mt-2.5">
+            <p class="text-xs sm:text-sm text-emerald-royal/80 font-medium mt-2.5">
               إعداد إعلام اللجنة الكاظمية بالملاحة
             </p>
           </div>
@@ -630,11 +630,32 @@
   </div>
 
   <!-- ========================================================= -->
+  <!-- 7. نافذة معاينة الصورة المحفوظة (بديل آمن للـ iPhone/Safari) -->
+  <!-- ========================================================= -->
+  <div id="savedImagePreviewModal" class="fixed inset-0 z-[75] hidden items-center justify-center p-4 bg-emerald-royal/85 backdrop-blur-sm overflow-y-auto">
+    <div class="bg-ivory-light border-2 border-gold rounded-3xl max-w-md w-full p-5 text-center shadow-2xl my-auto">
+      <div class="flex items-center justify-between mb-3">
+        <h3 class="font-bold text-emerald-royal text-base">بطاقتك جاهزة للحفظ</h3>
+        <button onclick="closeSavedImagePreview()" class="w-8 h-8 rounded-full bg-beige-light hover:bg-gold hover:text-white text-emerald-royal flex items-center justify-center cursor-pointer">✕</button>
+      </div>
+      <p class="text-xs text-emerald-royal/80 mb-3">
+        اضغط مطوّلاً على الصورة أدناه واختر <strong>«حفظ في الصور»</strong> أو شاركها مباشرة
+      </p>
+      <div class="rounded-2xl overflow-hidden border border-gold/50 shadow-md mb-4 bg-white">
+        <img id="savedImagePreviewImg" src="" alt="بطاقة هذه رسالته لك" class="w-full h-auto block" />
+      </div>
+      <button onclick="closeSavedImagePreview()" class="w-full py-2.5 rounded-xl emerald-gradient-bg text-gold-light font-bold text-sm cursor-pointer">
+        تم
+      </button>
+    </div>
+  </div>
+
+  <!-- ========================================================= -->
   <!-- المنطق البرمجي الكامل وقاعدة البيانات (100 قول موثق)      -->
   <!-- ========================================================= -->
   <script>
     /**
-     * إعداد الشعار المعتمد مع بديل متجهي آمن عند فشل التحميل أو حظر CORS
+     * إعداد الشعار المعتمد للعرض في الصفحة مع بديل متجهي آمن
      */
     const LOGO_URL = "https://up6.cc/2026/12/179720114067451.jpg";
     const FALLBACK_LOGO_SVG = "data:image/svg+xml;utf8," + encodeURIComponent(`
@@ -648,14 +669,10 @@
         </defs>
         <circle cx="100" cy="100" r="90" fill="none" stroke="url(#goldGrad)" stroke-width="3" stroke-dasharray="6 4"/>
         <polygon points="100,18 122,42 156,42 156,76 180,100 156,124 156,158 122,158 100,182 78,158 44,158 44,124 20,100 44,76 44,42 78,42" fill="none" stroke="#143D33" stroke-width="3"/>
-        <text x="100" y="96" text-anchor="middle" fill="#143D33" font-family="sans-serif" font-weight="bold" font-size="22">هذه رسالته</text>
-        <text x="100" y="124" text-anchor="middle" fill="#9E7814" font-family="sans-serif" font-weight="bold" font-size="20">لك ✦</text>
+        <text x="100" y="96" text-anchor="middle" fill="#143D33" font-family="sans-serif" font-weight="bold" font-size="22">اللجنة</text>
+        <text x="100" y="124" text-anchor="middle" fill="#9E7814" font-family="sans-serif" font-weight="bold" font-size="20">الكاظمية ✦</text>
       </svg>
     `);
-
-    // نسخة محملة مسبقاً بـ crossOrigin لتسهيل الرسم على Canvas دون تلويث السياق
-    let canvasReadyLogo = null;
-    let fallbackLogoImg = null;
 
     function initLogos() {
       const targets = document.querySelectorAll('[data-logo-target="true"]');
@@ -667,27 +684,10 @@
         };
         img.setAttribute('src', LOGO_URL);
       });
-
-      const svgFallbackPreloader = new Image();
-      svgFallbackPreloader.onload = function() {
-        fallbackLogoImg = svgFallbackPreloader;
-      };
-      svgFallbackPreloader.src = FALLBACK_LOGO_SVG;
-
-      const preloader = new Image();
-      preloader.crossOrigin = "anonymous";
-      preloader.onload = function() {
-        canvasReadyLogo = preloader;
-      };
-      preloader.onerror = function() {
-        canvasReadyLogo = null;
-      };
-      preloader.src = LOGO_URL;
     }
 
     /**
      * قاعدة البيانات الأساسية: 100 قول وحكمة موثقة من نهج البلاغة ومصادر الحديث المعتمدة
-     * مفصولة في هيكل بيانات نظيف: { id, text, source, category, active }
      */
     const DEFAULT_QUOTES_DB = [
       { id: 1, text: "كُنْ فِي الْفِتْنَةِ كَابْنِ اللَّبُونِ، لَا ظَهْرٌ فَيُرْكَبَ، وَلَا ضَرْعٌ فَيُحْلَبَ.", source: "نهج البلاغة — الحكمة رقم ١", category: "الحكمة", active: true },
@@ -908,8 +908,7 @@
     }
 
     /**
-     * معالجة الضغط على رقم من الشبكة:
-     * اختيار عشوائي حقيقي غير متكرر دون ربط الرقم برسالة ثابتة
+     * معالجة الضغط على رقم من الشبكة
      */
     function handleNumberClick(num) {
       currentSelectedNumber = num;
@@ -926,16 +925,13 @@
         return;
       }
 
-      // تصفية الأقوال التي لم تظهر للزائر بعد
       let unseenQuotes = activeQuotes.filter(q => !seenQuoteIds.includes(q.id));
 
-      // عند استنفاد جميع الرسائل المتاحة
       if (unseenQuotes.length === 0) {
         openCompletionModal();
         return;
       }
 
-      // تجنب ظهور نفس الرسالة مرتين متتاليتين إن أمكن
       if (unseenQuotes.length > 1 && currentDisplayedQuote) {
         unseenQuotes = unseenQuotes.filter(q => q.id !== currentDisplayedQuote.id);
       }
@@ -985,17 +981,11 @@
       document.body.style.overflow = '';
     }
 
-    /**
-     * اختيار رسالة أخرى مباشرة
-     */
     function pickAnotherMessage() {
       const randomNum = getCryptoRandomInt(100) + 1;
       handleNumberClick(randomNum);
     }
 
-    /**
-     * تحديث العدادات وشريط التقدم في الواجهة الرئيسية
-     */
     function updateCountersUI() {
       const activeQuotes = quotesDatabase.filter(q => q.active !== false);
       const activeIds = new Set(activeQuotes.map(q => q.id));
@@ -1021,9 +1011,6 @@
       }
     }
 
-    /**
-     * نافذة إتمام جميع الرسائل وبدء دورة جديدة
-     */
     function openCompletionModal() {
       closeMessageModal();
       const modal = document.getElementById('completionModal');
@@ -1064,10 +1051,12 @@
       const siteUrl = window.location.href.split('#')[0];
       const message = [
         `✦ *هذه رسالته لك* ✦`,
-        `اللجنة الكاظمية بالملاحة تبارك لكم ذكرى ولادة وليد الكعبة، أمير المؤمنين الإمام علي بن أبي طالب (عليه السلام).`,
+        `نبارك لكم ذكرى ولادة وليد الكعبة، أمير المؤمنين الإمام علي بن أبي طالب (عليه السلام).`,
         ``,
         `اختر رقمًا، ودع الحظ يختار لك رسالة من نور كلمات أمير المؤمنين (عليه السلام):`,
-        `${siteUrl}`
+        `${siteUrl}`,
+        ``,
+        `🕊️ *إعداد إعلام اللجنة الكاظمية بالملاحة*`
       ].join('\n');
 
       const whatsappUrl = `https://api.whatsapp.com/send?text=${encodeURIComponent(message)}`;
@@ -1100,196 +1089,404 @@
     }
 
     /**
-     * رسم الشعار بأمان داخل Canvas دون كسر التصدير عند حظر CORS
+     * رسم ختم/شعار اللجنة الكاظمية متجهياً داخل Canvas (لا يلوّث Canvas أبداً ويعمل على جميع المتصفحات)
      */
-    function drawLogoSafelyOnCanvas(ctx, centerX, centerY, targetHeight) {
-      const candidates = [canvasReadyLogo, fallbackLogoImg];
+    function drawCommitteeEmblemOnCanvas(ctx, centerX, centerY, radius) {
+      ctx.save();
 
-      for (const candidate of candidates) {
-        if (candidate && candidate.complete && candidate.naturalWidth > 0 && candidate.naturalHeight > 0) {
-          try {
-            const aspectRatio = candidate.naturalWidth / candidate.naturalHeight;
-            const drawH = targetHeight;
-            const drawW = Math.min(280, Math.max(60, drawH * aspectRatio));
-            const drawX = centerX - drawW / 2;
-            const drawY = centerY - drawH / 2;
-            ctx.save();
-            ctx.drawImage(candidate, drawX, drawY, drawW, drawH);
-            ctx.restore();
-            return true;
-          } catch (err) {
-            // ننتقل إلى البديل التالي بأمان دون إيقاف حفظ الصورة
-          }
-        }
-      }
-      return false;
+      // الدائرة الخارجية الذهبية
+      ctx.beginPath();
+      ctx.arc(centerX, centerY, radius, 0, Math.PI * 2);
+      ctx.fillStyle = '#FFFFFF';
+      ctx.fill();
+      ctx.lineWidth = 3;
+      ctx.strokeStyle = '#C59B27';
+      ctx.stroke();
+
+      // الدائرة الداخلية الزمردية
+      ctx.beginPath();
+      ctx.arc(centerX, centerY, radius - 6, 0, Math.PI * 2);
+      ctx.lineWidth = 1.5;
+      ctx.strokeStyle = '#143D33';
+      ctx.stroke();
+
+      // نص الختم
+      ctx.fillStyle = '#143D33';
+      ctx.font = 'bold 15px "Tajawal", sans-serif';
+      ctx.textAlign = 'center';
+      ctx.fillText('اللجنة', centerX, centerY - 3);
+
+      ctx.fillStyle = '#9E7814';
+      ctx.font = 'bold 13px "Tajawal", sans-serif';
+      ctx.fillText('الكاظمية', centerX, centerY + 15);
+
+      ctx.restore();
     }
 
     /**
-     * إتمام عملية التحميل عبر رابط مؤقت أو فتح الصورة في نافذة بديلة عند تقييد التنزيل المباشر
+     * نافذة معاينة الصورة المحفوظة (مفيدة جداً لمتصفح iPhone Safari عند الرغبة في الحفظ في ألبوم الكاميرا)
      */
-    function triggerCanvasDownload(canvas, fileName) {
+    function openSavedImagePreview(dataUrl) {
+      const modal = document.getElementById('savedImagePreviewModal');
+      const img = document.getElementById('savedImagePreviewImg');
+      if (modal && img) {
+        img.src = dataUrl;
+        modal.classList.remove('hidden');
+        modal.classList.add('flex');
+      }
+    }
+
+    function closeSavedImagePreview() {
+      const modal = document.getElementById('savedImagePreviewModal');
+      if (modal) {
+        modal.classList.add('hidden');
+        modal.classList.remove('flex');
+      }
+    }
+
+    /**
+     * توليد بطاقة صورة عالية الدقة (1080x1350) وحفظها بأمان تام على الجوال والكمبيوتر
+     */
+    function downloadQuoteImage() {
+      if (!currentDisplayedQuote) return;
+      showToast('جاري تجهيز البطاقة بجودة عالية...', 'info');
+
+      setTimeout(() => {
+        try {
+          const canvas = document.createElement('canvas');
+          const W = 1080;
+          const H = 1350;
+          canvas.width = W;
+          canvas.height = H;
+          const ctx = canvas.getContext('2d');
+
+          if (!ctx) {
+            throw new Error('Canvas 2D context unavailable');
+          }
+
+          // 1. الخلفية العاجية الدافئة
+          const bgGrad = ctx.createLinearGradient(0, 0, W, H);
+          bgGrad.addColorStop(0, '#FDFBF7');
+          bgGrad.addColorStop(0.5, '#F8F2E4');
+          bgGrad.addColorStop(1, '#F3ECDD');
+          ctx.fillStyle = bgGrad;
+          ctx.fillRect(0, 0, W, H);
+
+          // 2. زخرفة هندسية خفيفة في الخلفية
+          ctx.save();
+          ctx.strokeStyle = 'rgba(197, 155, 39, 0.10)';
+          ctx.lineWidth = 2;
+          for (let x = 0; x <= W; x += 135) {
+            for (let y = 0; y <= H; y += 135) {
+              ctx.beginPath();
+              ctx.arc(x, y, 45, 0, Math.PI * 2);
+              ctx.stroke();
+              ctx.strokeRect(x - 32, y - 32, 64, 64);
+            }
+          }
+          ctx.restore();
+
+          // 3. الإطار الزمردي والذهبي الخارجي
+          ctx.strokeStyle = '#143D33';
+          ctx.lineWidth = 18;
+          ctx.strokeRect(36, 36, W - 72, H - 72);
+
+          ctx.strokeStyle = '#C59B27';
+          ctx.lineWidth = 5;
+          ctx.strokeRect(56, 56, W - 112, H - 112);
+
+          // 4. شريط علوي زمردي فخم
+          ctx.fillStyle = '#143D33';
+          roundRect(ctx, W / 2 - 260, 105, 520, 74, 37, true, false);
+          ctx.strokeStyle = '#C59B27';
+          ctx.lineWidth = 2.5;
+          roundRect(ctx, W / 2 - 260, 105, 520, 74, 37, false, true);
+
+          ctx.fillStyle = '#DFC16D';
+          ctx.font = 'bold 34px "Tajawal", sans-serif';
+          ctx.textAlign = 'center';
+          ctx.fillText('✦  هذه رسالته لك  ✦', W / 2, 154);
+
+          // 5. عنوان فرعي
+          ctx.fillStyle = '#7A5B0B';
+          ctx.font = 'bold 34px "Amiri", serif';
+          ctx.fillText('قال أمير المؤمنين الإمام علي بن أبي طالب (عليه السلام):', W / 2, 258);
+
+          // فاصل زخرفي علوي
+          drawOrnamentDivider(ctx, W / 2, 305);
+
+          // 6. رسم نص القول بتوزيع سطور تلقائي وموزون
+          const quoteFull = `«${currentDisplayedQuote.text}»`;
+          ctx.fillStyle = '#143D33';
+
+          let fontSize = 56;
+          if (quoteFull.length > 180) fontSize = 44;
+          else if (quoteFull.length > 110) fontSize = 50;
+
+          ctx.font = `bold ${fontSize}px "Amiri", serif`;
+          const maxTextWidth = W - 210;
+          const lines = wrapArabicText(ctx, quoteFull, maxTextWidth);
+          const lineHeight = fontSize * 1.65;
+          const totalTextHeight = lines.length * lineHeight;
+
+          const centerZoneTop = 345;
+          const centerZoneBottom = 925;
+          let startY = centerZoneTop + ((centerZoneBottom - centerZoneTop) - totalTextHeight) / 2 + fontSize * 0.8;
+
+          lines.forEach((line, idx) => {
+            ctx.fillText(line, W / 2, startY + idx * lineHeight);
+          });
+
+          // 7. فاصل زخرفي سفلي
+          drawOrnamentDivider(ctx, W / 2, 975);
+
+          // 8. صندوق المصدر الدقيق
+          ctx.fillStyle = 'rgba(255, 255, 255, 0.88)';
+          roundRect(ctx, 140, 1005, W - 280, 74, 20, true, false);
+          ctx.strokeStyle = '#C59B27';
+          ctx.lineWidth = 2;
+          roundRect(ctx, 140, 1005, W - 280, 74, 20, false, true);
+
+          ctx.fillStyle = '#143D33';
+          ctx.font = 'bold 29px "Amiri", serif';
+          ctx.fillText(`المصدر: ${currentDisplayedQuote.source}`, W / 2, 1052);
+
+          // 9. عبارة المناسبة وحقوق الإعداد وختم اللجنة في الأسفل
+          ctx.fillStyle = '#1B5244';
+          ctx.font = '500 23px "Tajawal", sans-serif';
+          ctx.fillText('بمناسبة ذكرى مولد أمير المؤمنين علي بن أبي طالب (عليه السلام)', W / 2, 1122);
+
+          ctx.fillStyle = '#7A5B0B';
+          ctx.font = 'bold 24px "Tajawal", sans-serif';
+          ctx.fillText('إعداد إعلام اللجنة الكاظمية بالملاحة', W / 2, 1158);
+
+          drawCommitteeEmblemOnCanvas(ctx, W / 2, 1232, 38);
+
+          // توليد رابط الصورة وحفظها
+          const dataUrl = canvas.toDataURL('image/png', 1.0);
+          const link = document.createElement('a');
+          link.download = `رسالته-لك-${currentDisplayedQuote.id}.png`;
+          link.href = dataUrl;
+          document.body.appendChild(link);
+          link.click();
+          document.body.removeChild(link);
+
+          // على أجهزة iPhone / iPad، نعرض الصورة في نافذة معاينة مباشرة ليتمكن الزائر من حفظها في ألبوم الصور بلمسة مطولة
+          const isIOS = /iPad|iPhone|iPod/.test(navigator.userAgent) ||
+            (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+          if (isIOS) {
+            openSavedImagePreview(dataUrl);
+          }
+
+          showToast('تم تجهيز البطاقة بنجاح!', 'success');
+        } catch (err) {
+          console.error('Download image error:', err);
+          showToast('تعذر إنشاء الصورة على هذا المتصفح.', 'error');
+        }
+      }, 100);
+    }
+
+    function wrapArabicText(ctx, text, maxWidth) {
+      const words = text.split(' ');
+      const lines = [];
+      let currentLine = words[0] || '';
+
+      for (let i = 1; i < words.length; i++) {
+        const word = words[i];
+        const width = ctx.measureText(currentLine + ' ' + word).width;
+        if (width < maxWidth) {
+          currentLine += ' ' + word;
+        } else {
+          lines.push(currentLine);
+          currentLine = word;
+        }
+      }
+      if (currentLine) lines.push(currentLine);
+      return lines;
+    }
+
+    function roundRect(ctx, x, y, width, height, radius, fill, stroke) {
+      ctx.beginPath();
+      ctx.moveTo(x + radius, y);
+      ctx.lineTo(x + width - radius, y);
+      ctx.quadraticCurveTo(x + width, y, x + width, y + radius);
+      ctx.lineTo(x + width, y + height - radius);
+      ctx.quadraticCurveTo(x + width, y + height, x + width - radius, y + height);
+      ctx.lineTo(x + radius, y + height);
+      ctx.quadraticCurveTo(x, y + height, x, y + height - radius);
+      ctx.lineTo(x, y + radius);
+      ctx.quadraticCurveTo(x, y, x + radius, y);
+      ctx.closePath();
+      if (fill) ctx.fill();
+      if (stroke) ctx.stroke();
+    }
+
+    function drawOrnamentDivider(ctx, centerX, y) {
+      ctx.save();
+      ctx.strokeStyle = '#C59B27';
+      ctx.lineWidth = 2;
+      ctx.beginPath();
+      ctx.moveTo(centerX - 180, y);
+      ctx.lineTo(centerX - 28, y);
+      ctx.moveTo(centerX + 28, y);
+      ctx.lineTo(centerX + 180, y);
+      ctx.stroke();
+
+      ctx.fillStyle = '#C59B27';
+      ctx.font = '24px serif';
+      ctx.textAlign = 'center';
+      ctx.fillText('❖', centerX, y + 8);
+      ctx.restore();
+    }
+
+    /**
+     * نافذة رمز الاستجابة السريع (QR Code)
+     */
+    function openQrModal() {
+      const modal = document.getElementById('qrModal');
+      const container = document.getElementById('qrcodeContainer');
+      const urlDisplay = document.getElementById('currentUrlDisplay');
+      const currentUrl = window.location.href.split('#')[0];
+
+      urlDisplay.textContent = currentUrl;
+      container.innerHTML = '';
+
+      if (typeof QRCode !== 'undefined') {
+        qrCodeInstance = new QRCode(container, {
+          text: currentUrl,
+          width: 200,
+          height: 200,
+          colorDark: '#143D33',
+          colorLight: '#FFFFFF',
+          correctLevel: QRCode.CorrectLevel.H
+        });
+      }
+
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    }
+
+    function closeQrModal() {
+      const modal = document.getElementById('qrModal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    }
+
+    function copySiteLink() {
+      const currentUrl = window.location.href.split('#')[0];
+      const tempInput = document.createElement('input');
+      tempInput.value = currentUrl;
+      document.body.appendChild(tempInput);
+      tempInput.select();
+      document.execCommand('copy');
+      document.body.removeChild(tempInput);
+      showToast('تم نسخ رابط الموقع بنجاح!', 'success');
+    }
+
+    function downloadQrPoster() {
+      const qrCanvas = document.querySelector('#qrcodeContainer canvas');
+      if (!qrCanvas) {
+        showToast('يرجى الانتظار حتى يكتمل توليد الرمز.', 'error');
+        return;
+      }
+
       try {
-        const dataUrl = canvas.toDataURL('image/png', 1.0);
+        const poster = document.createElement('canvas');
+        poster.width = 800;
+        poster.height = 1060;
+        const ctx = poster.getContext('2d');
+
+        ctx.fillStyle = '#FBF8F1';
+        ctx.fillRect(0, 0, 800, 1060);
+
+        ctx.strokeStyle = '#143D33';
+        ctx.lineWidth = 14;
+        ctx.strokeRect(28, 28, 744, 1004);
+
+        ctx.strokeStyle = '#C59B27';
+        ctx.lineWidth = 4;
+        ctx.strokeRect(44, 44, 712, 972);
+
+        ctx.fillStyle = '#143D33';
+        ctx.font = 'bold 54px "Aref Ruqaa", serif';
+        ctx.textAlign = 'center';
+        ctx.fillText('هذه رسالته لك', 400, 145);
+
+        ctx.fillStyle = '#7A5B0B';
+        ctx.font = 'bold 26px "Tajawal", sans-serif';
+        ctx.fillText('بمناسبة ذكرى مولد أمير المؤمنين الإمام علي (عليه السلام)', 400, 205);
+
+        ctx.fillStyle = '#FFFFFF';
+        roundRect(ctx, 210, 255, 380, 380, 24, true, false);
+        ctx.strokeStyle = '#C59B27';
+        ctx.lineWidth = 3;
+        roundRect(ctx, 210, 255, 380, 380, 24, false, true);
+
+        ctx.drawImage(qrCanvas, 240, 285, 320, 320);
+
+        ctx.fillStyle = '#143D33';
+        ctx.font = 'bold 28px "Tajawal", sans-serif';
+        ctx.fillText('امسح الرمز بكاميرا الجوال', 400, 705);
+        ctx.font = '500 24px "Tajawal", sans-serif';
+        ctx.fillText('واختر رقمًا لتستلم رسالتك من نور كلماته', 400, 748);
+
+        ctx.fillStyle = '#7A5B0B';
+        ctx.font = 'bold 23px "Tajawal", sans-serif';
+        ctx.fillText('إعداد إعلام اللجنة الكاظمية بالملاحة', 400, 805);
+
+        drawCommitteeEmblemOnCanvas(ctx, 400, 885, 42);
+
+        const dataUrl = poster.toDataURL('image/png', 1.0);
         const link = document.createElement('a');
-        link.download = fileName;
+        link.download = 'QR-هذه-رسالته-لك.png';
         link.href = dataUrl;
         document.body.appendChild(link);
         link.click();
         document.body.removeChild(link);
-        return true;
-      } catch (taintErr) {
-        if (typeof canvas.toBlob === 'function') {
-          canvas.toBlob((blob) => {
-            if (!blob) {
-              showToast('تعذر إنشاء الصورة على هذا المتصفح.', 'error');
-              return;
-            }
-            const blobUrl = URL.createObjectURL(blob);
-            const link = document.createElement('a');
-            link.download = fileName;
-            link.href = blobUrl;
-            document.body.appendChild(link);
-            link.click();
-            document.body.removeChild(link);
-            setTimeout(() => URL.revokeObjectURL(blobUrl), 4000);
-            showToast('تم حفظ البطاقة كصورة بنجاح!', 'success');
-          }, 'image/png');
-          return false;
+
+        const isIOS = /iPad|iPhone|iPod/.test(navigator.userAgent) ||
+          (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+        if (isIOS) {
+          openSavedImagePreview(dataUrl);
         }
-        throw taintErr;
+
+        showToast('تم تحميل ملصق QR للطباعة!', 'success');
+      } catch (err) {
+        console.error('QR poster error:', err);
+        showToast('تعذر تحميل ملصق QR على هذا المتصفح.', 'error');
       }
     }
 
     /**
-     * توليد بطاقة صورة عالية الدقة (1080x1350) وحفظها
+     * =========================================================
+     * لوحة الإدارة (Admin Dashboard)
+     * =========================================================
      */
-    async function downloadQuoteImage() {
-      if (!currentDisplayedQuote) return;
-      showToast('جاري تجهيز البطاقة بجودة عالية...', 'info');
+    function openAdminAuth() {
+      document.getElementById('adminPasswordInput').value = '';
+      document.getElementById('adminAuthError').classList.add('hidden');
+      const modal = document.getElementById('adminAuthModal');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+      setTimeout(() => document.getElementById('adminPasswordInput').focus(), 100);
+    }
 
-      if (document.fonts && document.fonts.ready) {
-        try {
-          await document.fonts.ready;
-        } catch (fontErr) {
-          // نكمل بالخطوط المتاحة في المتصفح
-        }
-      }
+    function closeAdminAuth() {
+      const modal = document.getElementById('adminAuthModal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    }
 
-      try {
-        const canvas = document.createElement('canvas');
-        const W = 1080;
-        const H = 1350;
-        canvas.width = W;
-        canvas.height = H;
-        const ctx = canvas.getContext('2d');
+    function handleAdminLogin(e) {
+      e.preventDefault();
+      const inputVal = document.getElementById('adminPasswordInput').value.trim();
+      const savedPass = localStorage.getItem(STORAGE_KEYS.ADMIN_PASS) || '13rajab';
 
-        // 1. الخلفية العاجية الدافئة
-        const bgGrad = ctx.createLinearGradient(0, 0, W, H);
-        bgGrad.addColorStop(0, '#FDFBF7');
-        bgGrad.addColorStop(0.5, '#F8F2E4');
-        bgGrad.addColorStop(1, '#F3ECDD');
-        ctx.fillStyle = bgGrad;
-        ctx.fillRect(0, 0, W, H);
-
-        // 2. زخرفة هندسية خفيفة في الخلفية
-        ctx.save();
-        ctx.strokeStyle = 'rgba(197, 155, 39, 0.10)';
-        ctx.lineWidth = 2;
-        for (let x = 0; x <= W; x += 135) {
-          for (let y = 0; y <= H; y += 135) {
-            ctx.beginPath();
-            ctx.arc(x, y, 45, 0, Math.PI * 2);
-            ctx.stroke();
-            ctx.strokeRect(x - 32, y - 32, 64, 64);
-          }
-        }
-        ctx.restore();
-
-        // 3. الإطار الزمردي والذهبي الخارجي
-        ctx.strokeStyle = '#143D33';
-        ctx.lineWidth = 18;
-        ctx.strokeRect(36, 36, W - 72, H - 72);
-
-        ctx.strokeStyle = '#C59B27';
-        ctx.lineWidth = 5;
-        ctx.strokeRect(56, 56, W - 112, H - 112);
-
-        // 4. شريط علوي زمردي فخم
-        ctx.fillStyle = '#143D33';
-        roundRect(ctx, W / 2 - 260, 105, 520, 74, 37, true, false);
-        ctx.strokeStyle = '#C59B27';
-        ctx.lineWidth = 2.5;
-        roundRect(ctx, W / 2 - 260, 105, 520, 74, 37, false, true);
-
-        ctx.fillStyle = '#DFC16D';
-        ctx.font = 'bold 34px "Tajawal", sans-serif';
-        ctx.textAlign = 'center';
-        ctx.direction = 'rtl';
-        ctx.fillText('✦  هذه رسالته لك  ✦', W / 2, 154);
-
-        // 5. عنوان فرعي
-        ctx.fillStyle = '#7A5B0B';
-        ctx.font = 'bold 34px "Amiri", serif';
-        ctx.fillText('قال أمير المؤمنين الإمام علي بن أبي طالب (عليه السلام):', W / 2, 258);
-
-        // فاصل زخرفي علوي
-        drawOrnamentDivider(ctx, W / 2, 305);
-
-        // 6. رسم نص القول بتوزيع سطور تلقائي وموزون
-        const quoteFull = `«${currentDisplayedQuote.text}»`;
-        ctx.fillStyle = '#143D33';
-
-        let fontSize = 56;
-        if (quoteFull.length > 180) fontSize = 44;
-        else if (quoteFull.length > 110) fontSize = 50;
-
-        ctx.font = `bold ${fontSize}px "Amiri", serif`;
-        const maxTextWidth = W - 210;
-        const lines = wrapArabicText(ctx, quoteFull, maxTextWidth);
-        const lineHeight = fontSize * 1.65;
-        const totalTextHeight = lines.length * lineHeight;
-
-        const centerZoneTop = 345;
-        const centerZoneBottom = 935;
-        let startY = centerZoneTop + ((centerZoneBottom - centerZoneTop) - totalTextHeight) / 2 + fontSize * 0.8;
-
-        lines.forEach((line, idx) => {
-          ctx.fillText(line, W / 2, startY + idx * lineHeight);
-        });
-
-        // 7. فاصل زخرفي سفلي
-        drawOrnamentDivider(ctx, W / 2, 980);
-
-        // 8. صندوق المصدر الدقيق
-        ctx.fillStyle = 'rgba(255, 255, 255, 0.88)';
-        roundRect(ctx, 140, 1015, W - 280, 74, 20, true, false);
-        ctx.strokeStyle = '#C59B27';
-        ctx.lineWidth = 2;
-        roundRect(ctx, 140, 1015, W - 280, 74, 20, false, true);
-
-        ctx.fillStyle = '#143D33';
-        ctx.font = 'bold 30px "Amiri", serif';
-        ctx.fillText(`المصدر: ${currentDisplayedQuote.source}`, W / 2, 1062);
-
-        // 9. عبارة المناسبة والحقوق والشعار في الأسفل
-        ctx.fillStyle = '#1B5244';
-        ctx.font = '500 22px "Tajawal", sans-serif';
-        ctx.fillText('بمناسبة ذكرى مولد أمير المؤمنين علي بن أبي طالب (عليه السلام)', W / 2, 1126);
-
-        ctx.fillStyle = '#7A5B0B';
-        ctx.font = 'bold 22px "Tajawal", sans-serif';
-        ctx.fillText('إعداد إعلام اللجنة الكاظمية بالملاحة', W / 2, 1158);
-
-        drawLogoSafelyOnCanvas(ctx, W / 2, 1226, 70);
-
-        const downloaded = triggerCanvasDownload(canvas, `رسالته-لك-${currentDisplayedQuote.id}.png`);
-        if (downloaded) {
-          showToast('تم حفظ البطاقة كصورة بنجاح!', 'success');
-        }
-      } catch (err) {
-        console.error(err);
-        showToast('تعذر إنشاء الصورة على هذا المتصفح.', 'error');
+      if (inputVal === savedPass) {
+        closeAdminAuth();
+        openAdminDashboard();
+      } else {
+        document.getElementById('adminAuthError').classList.remove('hidden');
       }
     }
 
@@ -1559,6 +1756,7 @@
         closeQrModal();
         closeAdminAuth();
         closeCustomConfirm();
+        closeSavedImagePreview();
       }
     });
   </script>
